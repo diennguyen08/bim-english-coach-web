@@ -29,8 +29,8 @@ export function todayView(ctx) {
         h('h2', {}, t(choice.titleVi, choice.title)), h('p', {}, t(choice.title, choice.goal)),
         div('actions', draft
           ? link(t('Tiếp tục phiên học', 'Resume session'), '#learn/' + draft.id, 'button primary')
-          : button(t('Bắt đầu · ' + profile.dailyMinutes + ' phút', 'Start · ' + profile.dailyMinutes + ' min'),
-            () => document.querySelector('#start-options').scrollIntoView({ block: 'nearest' }), 'button primary')),
+          : button(t('Luyện nói 1–1 · ' + profile.dailyMinutes + ' phút', 'One-to-one speaking · ' + profile.dailyMinutes + ' min'),
+            () => ctx.start(choice.id, 'chatgpt_bridge', ui.level ?? level), 'button primary')),
       ),
       div('hero-art', div('art-orbit'), div('art-orbit inner'), div('art-disc', h('span', {}, 'Aa'))),
     ),
@@ -199,7 +199,14 @@ function bridgeView(ctx, session, lesson, context) {
   })
   const active = () => sessionPrompt(master, state.profiles[0], session, lesson, context.filter(item => ui.share[item.id]))
   box.value = active()
-  return panel(t('Prompt cho ChatGPT', 'Prompt for ChatGPT'),
+  return panel(t('Luyện nói 1–1 với ChatGPT Voice', 'One-to-one speaking with ChatGPT Voice'),
+    h('ol', { class: 'instructions' },
+      h('li', {}, t('Sao chép prompt bên dưới. Trong ứng dụng ChatGPT, mở cuộc trò chuyện mới, dán và gửi một lần.',
+        'Copy the prompt below. In the ChatGPT app, open a new conversation, paste it and send it once.')),
+      h('li', {}, t('Ngay trong cuộc trò chuyện đó, nhấn biểu tượng Voice (sóng âm) cạnh ô nhập. Cho phép dùng mic nếu được hỏi, rồi nói “Hello”.',
+        'In that same chat, tap the Voice waveform beside the message field. Allow microphone access if asked, then say “Hello”.')),
+      h('li', {}, t('Trả lời bằng tiếng Anh hoặc tiếng Việt. Gia sư sẽ nói bằng tiếng Anh, sửa câu khi cần và chờ bạn nói lại.',
+        'Answer in English or Vietnamese. Your teacher speaks English, models a correction when needed and waits for you to try again.'))),
     h('p', { class: 'muted' }, t('Chọn mục muốn chia sẻ. Dùng tình huống giả định và kiểm tra nội dung trước khi dán.',
       'Choose what to share. Use fictional situations and review the prompt before pasting.')),
     context.map(item => h('label', { class: 'check' },
@@ -223,10 +230,8 @@ function bridgeView(ctx, session, lesson, context) {
       button(t('Tải Markdown', 'Download Markdown'), () => download(lesson.id + '-prompt.md', box.value)),
       h('a', { href: 'https://chatgpt.com/', target: '_blank', rel: 'noopener noreferrer', class: 'button' }, t('Mở ChatGPT ↗', 'Open ChatGPT ↗')),
     ),
-    h('ol', { class: 'instructions' },
-      h('li', {}, t('Dán prompt vào chat text, sau đó mở Voice để luyện.', 'Paste the prompt into a text chat, then open Voice to practice.')),
-      h('li', {}, t('Kết thúc Voice và gõ /end. Nếu thiếu ngữ cảnh, dán lại prompt và bổ sung diễn biến thực tế.', 'End Voice and type /end. If context is missing, paste the prompt again and add your session notes.')),
-      h('li', {}, t('Dán JSON bên dưới hoặc nhập báo cáo bằng tay.', 'Paste the JSON below or enter a report manually.'))),
+    h('p', { class: 'muted' }, t('Cuối buổi, thoát Voice và gõ /end trong cùng cuộc trò chuyện. Dán báo cáo JSON bên dưới hoặc nhập tay.',
+      'After practice, exit Voice and type /end in the same chat. Paste the JSON report below or enter it manually.')),
   )
 }
 
