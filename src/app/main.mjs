@@ -1,6 +1,6 @@
 import { h, div, button, link, status } from '../components/dom.mjs'
 import { openDatabase, transact } from '../storage/database.mjs'
-import { elapsed, pauseSession, startSession, completeSession, today } from '../domain/state.mjs'
+import { appVersion, elapsed, pauseSession, startSession, completeSession, today } from '../domain/state.mjs'
 import { dueItems } from '../domain/learning.mjs'
 import { todayView, learnView, timerView } from '../features/study.mjs'
 import { vocabularyView, reviewView, progressView } from '../features/library.mjs'
@@ -86,7 +86,7 @@ function render(focus = false) {
     settings: () => settingsView(ctx),
   })[route]()
   const brand = h('a', { class: 'brand', href: '#today' }, h('img', { src: './icon-192.png', alt: '', width: 40, height: 40 }),
-    h('span', {}, 'BIM English', h('small', {}, 'Coach')))
+    h('span', {}, 'BIM English', h('small', {}, 'Coach v' + appVersion)))
   const sidebar = h('aside', { class: 'sidebar' }, brand,
     hasProfile && h('nav', { 'aria-label': t('Điều hướng chính', 'Main navigation') },
       Object.entries(nav).map(([key, [vi, en, symbol]]) => h('a', {

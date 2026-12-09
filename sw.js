@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope)
 const prefix = 'bim-english-coach:' + scope.pathname + ':'
-const cacheName = prefix + 'd6a88316796e8771'
+const cacheName = prefix + '02f81a51d40f57a9'
 const assets = ["icon-192.png","icon-512.png","index.html","lessons.json","manifest.webmanifest","master-prompt.md","src/app/main.mjs","src/components/dom.mjs","src/domain/contracts.mjs","src/domain/learning.mjs","src/domain/state.mjs","src/features/library.mjs","src/features/settings.mjs","src/features/study.mjs","src/providers/bridge.mjs","src/storage/database.mjs","style.css"]
 const allow = new Set(assets.map(path => new URL(path, scope).href))
 const shell = new URL('index.html', scope).href
