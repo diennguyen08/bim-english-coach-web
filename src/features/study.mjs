@@ -32,8 +32,8 @@ function workplacePanel(ctx, session) {
       h('p', { class: 'muted' }, t('Bài ', 'Lesson ') + lesson.day + ' · ' + t(lesson.titleVi, lesson.title)),
       resource && h('a', { href: 'https://learnenglish.britishcouncil.org/free-resources/' + resource[1],
         target: '_blank', rel: 'noopener noreferrer' }, t('Học liệu · ', 'Practice material · ') + resource[0]),
-      session && h('p', {}, t('Buổi 15 phút: nghe ý chính 3 phút, nghe chi tiết 3 phút, đối thoại 6 phút, kiểm tra và lưu 3 phút.',
-        'For 15 minutes, spend 3 on gist, 3 on details, 6 on conversation and 3 on checking and saving.')),
+      session && h('p', {}, t('Với buổi 15 phút, dành khoảng 1 phút nhận việc, 12 phút đối thoại và 2 phút tự xử lý một yêu cầu mới. Bạn có thể tiếp tục nói khi hết bài.',
+        'For a 15-minute session, spend about 1 minute taking the assignment, 12 in conversation and 2 handling a fresh request. You can keep talking after the planned tasks.')),
       !session && div('actions', draft
         ? link(t('Tiếp tục buổi đang học', 'Resume current session'), '#learn/' + draft.id, 'button')
         : button(t('Bắt đầu buổi ', 'Start session ') + number, () => ctx.start(lessonId, 'chatgpt_bridge',
@@ -248,8 +248,8 @@ function bridgeView(ctx, session, lesson, context) {
         'Copy the prompt below. In the ChatGPT app, open a new conversation, paste it and send it once.')),
       h('li', {}, t('Ngay trong cuộc trò chuyện đó, nhấn biểu tượng Voice (sóng âm) cạnh ô nhập. Cho phép dùng mic nếu được hỏi, rồi nói “Hello”.',
         'In that same chat, tap the Voice waveform beside the message field. Allow microphone access if asked, then say “Hello”.')),
-      h('li', {}, t('Trả lời bằng tiếng Anh hoặc tiếng Việt. Gia sư sẽ nói bằng tiếng Anh, sửa câu khi cần và chờ bạn nói lại.',
-        'Answer in English or Vietnamese. Your teacher speaks English, models a correction when needed and waits for you to try again.'))),
+      h('li', {}, t('Giữ Voice mở suốt buổi. Bạn nói, hỏi lại hoặc báo tiến độ. Gia sư đợi bạn nói xong, sửa một điểm rồi hỏi tiếp theo ý bạn vừa nói. Khi bí từ, bạn có thể dùng tiếng Việt.',
+        'Stay in Voice throughout the session. Speak, ask a question or give an update. Your teacher waits until you finish, corrects one point and follows up on your answer. Use Vietnamese if you need a word.'))),
     h('p', { class: 'muted' }, t('Chọn mục muốn chia sẻ. Dùng tình huống giả định và kiểm tra nội dung trước khi dán.',
       'Choose what to share. Use fictional situations and review the prompt before pasting.')),
     results.length > 0 && h('label', { class: 'check' },
@@ -264,7 +264,6 @@ function bridgeView(ctx, session, lesson, context) {
         box.value = active()
       } }), item.meaningVi ?? item.original,
     )),
-    box,
     div('actions',
       button(t('Sao chép prompt', 'Copy session prompt'), async () => {
         try {
@@ -279,6 +278,7 @@ function bridgeView(ctx, session, lesson, context) {
       button(t('Tải Markdown', 'Download Markdown'), () => download(lesson.id + '-prompt.md', box.value)),
       h('a', { href: 'https://chatgpt.com/', target: '_blank', rel: 'noopener noreferrer', class: 'button' }, t('Mở ChatGPT ↗', 'Open ChatGPT ↗')),
     ),
+    box,
     h('p', { class: 'muted' }, t('Cuối buổi, thoát Voice và gõ /end trong cùng cuộc trò chuyện. Dán báo cáo JSON bên dưới hoặc nhập tay.',
       'After practice, exit Voice and type /end in the same chat. Paste the JSON report below or enter it manually.')),
   )
