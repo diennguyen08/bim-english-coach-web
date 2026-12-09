@@ -1,0 +1,5132 @@
+[
+  {
+    "id": "day-001",
+    "day": 1,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "baseline",
+    "title": "Introduce yourself",
+    "titleVi": "Giới thiệu bản thân",
+    "goal": "I can introduce yourself in a short exchange.",
+    "warmup": "What's your first name?",
+    "turns": [
+      "What's your first name?",
+      "What do you do?",
+      "Who do you work with?",
+      "What are you working on today?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'm a BIM designer.",
+        "meaningVi": "Tôi là người thiết kế BIM.",
+        "example": "I'm a BIM designer."
+      },
+      {
+        "phrase": "I work with a design team.",
+        "meaningVi": "Tôi làm cùng một nhóm thiết kế.",
+        "example": "I work with a design team."
+      },
+      {
+        "phrase": "Could you say that again?",
+        "meaningVi": "Bạn nói lại được không?",
+        "example": "Could you say that again?"
+      }
+    ],
+    "recallPrompts": [
+      "Tôi là người thiết kế BIM.",
+      "Tôi làm cùng một nhóm thiết kế.",
+      "Bạn nói lại được không?"
+    ],
+    "examples": [
+      "I'm a BIM designer.",
+      "I work with a design team.",
+      "Could you say that again?"
+    ],
+    "commonError": {
+      "original": "I am work with a team.",
+      "correction": "I work with a team."
+    },
+    "transfer": "Introduce yourself to a new teammate in two sentences.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What are you working on today?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-002",
+    "day": 2,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "daily",
+    "title": "Meet a new neighbor",
+    "titleVi": "Làm quen hàng xóm",
+    "goal": "I can meet a new neighbor in a short exchange.",
+    "warmup": "Do you live in this building?",
+    "turns": [
+      "Do you live in this building?",
+      "When did you move in?",
+      "Which floor are you on?",
+      "What is your neighbor's name?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I just moved in.",
+        "meaningVi": "Tôi vừa chuyển tới.",
+        "example": "I just moved in."
+      },
+      {
+        "phrase": "I live upstairs.",
+        "meaningVi": "Tôi ở tầng trên.",
+        "example": "I live upstairs."
+      },
+      {
+        "phrase": "Nice to meet you.",
+        "meaningVi": "Rất vui được gặp bạn.",
+        "example": "Nice to meet you."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi vừa chuyển tới.",
+      "Tôi ở tầng trên.",
+      "Rất vui được gặp bạn."
+    ],
+    "examples": [
+      "I just moved in.",
+      "I live upstairs.",
+      "Nice to meet you."
+    ],
+    "commonError": {
+      "original": "I live in upstairs.",
+      "correction": "I live upstairs."
+    },
+    "transfer": "Greet someone you meet in the elevator for the first time.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What is your neighbor's name?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-003",
+    "day": 3,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "office",
+    "title": "Describe your role",
+    "titleVi": "Mô tả vai trò",
+    "goal": "I can describe your role in a short exchange.",
+    "warmup": "What do you prepare?",
+    "turns": [
+      "What do you prepare?",
+      "What do you update?",
+      "When do you check details?",
+      "Which task do you do every day?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I prepare drawings.",
+        "meaningVi": "Tôi chuẩn bị bản vẽ.",
+        "example": "I prepare drawings."
+      },
+      {
+        "phrase": "I update the model.",
+        "meaningVi": "Tôi cập nhật mô hình.",
+        "example": "I update the model."
+      },
+      {
+        "phrase": "I check details.",
+        "meaningVi": "Tôi kiểm tra chi tiết.",
+        "example": "I check details."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi chuẩn bị bản vẽ.",
+      "Tôi cập nhật mô hình.",
+      "Tôi kiểm tra chi tiết."
+    ],
+    "examples": [
+      "I prepare drawings.",
+      "I update the model.",
+      "I check details."
+    ],
+    "commonError": {
+      "original": "I am prepare drawings.",
+      "correction": "I prepare drawings."
+    },
+    "transfer": "Tell a visitor what you do on a typical workday.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Which task do you do every day?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-004",
+    "day": 4,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "reflex",
+    "title": "Catch a name and number",
+    "titleVi": "Nghe tên và số",
+    "goal": "I can catch a name and number in a short exchange.",
+    "warmup": "Who is the meeting with?",
+    "turns": [
+      "Who is the meeting with?",
+      "Was the room number thirteen or thirty?",
+      "How do you spell Lee?",
+      "Can you confirm both details?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Could you spell your name?",
+        "meaningVi": "Bạn đánh vần tên được không?",
+        "example": "Could you spell your name?"
+      },
+      {
+        "phrase": "Did you say thirteen?",
+        "meaningVi": "Bạn nói mười ba phải không?",
+        "example": "Did you say thirteen?"
+      },
+      {
+        "phrase": "Let me repeat that.",
+        "meaningVi": "Để tôi nhắc lại.",
+        "example": "Let me repeat that."
+      }
+    ],
+    "recallPrompts": [
+      "Bạn đánh vần tên được không?",
+      "Bạn nói mười ba phải không?",
+      "Để tôi nhắc lại."
+    ],
+    "examples": [
+      "Could you spell your name?",
+      "Did you say thirteen?",
+      "Let me repeat that."
+    ],
+    "commonError": {
+      "original": "Can you spelling it?",
+      "correction": "Can you spell it?"
+    },
+    "transfer": "Confirm a caller's name and extension before ending a call.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Can you confirm both details?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-005",
+    "day": 5,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "meeting",
+    "title": "Greet your team",
+    "titleVi": "Chào nhóm",
+    "goal": "I can greet your team in a short exchange.",
+    "warmup": "How would you greet the group?",
+    "turns": [
+      "How would you greet the group?",
+      "Is everyone here?",
+      "What do you say before you start?",
+      "How do you greet someone who joins late?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Good morning, everyone.",
+        "meaningVi": "Chào buổi sáng mọi người.",
+        "example": "Good morning, everyone."
+      },
+      {
+        "phrase": "Glad to be here.",
+        "meaningVi": "Rất vui được có mặt.",
+        "example": "Glad to be here."
+      },
+      {
+        "phrase": "Shall we start?",
+        "meaningVi": "Mình bắt đầu nhé?",
+        "example": "Shall we start?"
+      }
+    ],
+    "recallPrompts": [
+      "Chào buổi sáng mọi người.",
+      "Rất vui được có mặt.",
+      "Mình bắt đầu nhé?"
+    ],
+    "examples": [
+      "Good morning, everyone.",
+      "Glad to be here.",
+      "Shall we start?"
+    ],
+    "commonError": {
+      "original": "Good morning for everyone.",
+      "correction": "Good morning, everyone."
+    },
+    "transfer": "Open a short online meeting with a greeting and a question.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How do you greet someone who joins late?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-006",
+    "day": 6,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "daily",
+    "title": "Make small talk",
+    "titleVi": "Trò chuyện xã giao",
+    "goal": "I can make small talk in a short exchange.",
+    "warmup": "How was your weekend?",
+    "turns": [
+      "How was your weekend?",
+      "What did you do on Sunday?",
+      "Did you stay home?",
+      "What can you ask me in return?"
+    ],
+    "phrases": [
+      {
+        "phrase": "How was your weekend?",
+        "meaningVi": "Cuối tuần của bạn thế nào?",
+        "example": "How was your weekend?"
+      },
+      {
+        "phrase": "It was pretty quiet.",
+        "meaningVi": "Khá yên tĩnh.",
+        "example": "It was pretty quiet."
+      },
+      {
+        "phrase": "How about you?",
+        "meaningVi": "Còn bạn thì sao?",
+        "example": "How about you?"
+      }
+    ],
+    "recallPrompts": [
+      "Cuối tuần của bạn thế nào?",
+      "Khá yên tĩnh.",
+      "Còn bạn thì sao?"
+    ],
+    "examples": [
+      "How was your weekend?",
+      "It was pretty quiet.",
+      "How about you?"
+    ],
+    "commonError": {
+      "original": "How your weekend?",
+      "correction": "How was your weekend?"
+    },
+    "transfer": "Ask a teammate about their evening and respond to their answer.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What can you ask me in return?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-007",
+    "day": 7,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "review",
+    "title": "First-week recap",
+    "titleVi": "Tổng kết tuần đầu",
+    "goal": "I can first-week recap in a short exchange.",
+    "warmup": "Where did you meet your new teammate?",
+    "turns": [
+      "Where did you meet your new teammate?",
+      "What is one task you do?",
+      "How do you check a room number?",
+      "How would you end the introduction?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Nice to meet you.",
+        "meaningVi": "Rất vui được gặp bạn.",
+        "example": "Nice to meet you."
+      },
+      {
+        "phrase": "I update the model.",
+        "meaningVi": "Tôi cập nhật mô hình.",
+        "example": "I update the model."
+      },
+      {
+        "phrase": "Let me repeat that.",
+        "meaningVi": "Để tôi nhắc lại.",
+        "example": "Let me repeat that."
+      }
+    ],
+    "recallPrompts": [
+      "Rất vui được gặp bạn.",
+      "Tôi cập nhật mô hình.",
+      "Để tôi nhắc lại."
+    ],
+    "examples": [
+      "Nice to meet you.",
+      "I update the model.",
+      "Let me repeat that."
+    ],
+    "commonError": {
+      "original": "I am update the model.",
+      "correction": "I update the model."
+    },
+    "transfer": "Introduce a teammate and confirm where to meet.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How would you end the introduction?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-008",
+    "day": 8,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "bim",
+    "title": "Describe a work routine",
+    "titleVi": "Nói về việc thường ngày",
+    "goal": "I can describe a work routine in a short exchange.",
+    "warmup": "What do you do first?",
+    "turns": [
+      "What do you do first?",
+      "When do you review the model?",
+      "Who gets your update?",
+      "What do you do last?"
+    ],
+    "phrases": [
+      {
+        "phrase": "First, I check my tasks.",
+        "meaningVi": "Đầu tiên tôi xem đầu việc.",
+        "example": "First, I check my tasks."
+      },
+      {
+        "phrase": "I review the model before lunch.",
+        "meaningVi": "Tôi rà soát mô hình trước giờ trưa.",
+        "example": "I review the model before lunch."
+      },
+      {
+        "phrase": "I send an update at the end of the day.",
+        "meaningVi": "Tôi gửi cập nhật cuối ngày.",
+        "example": "I send an update at the end of the day."
+      }
+    ],
+    "recallPrompts": [
+      "Đầu tiên tôi xem đầu việc.",
+      "Tôi rà soát mô hình trước giờ trưa.",
+      "Tôi gửi cập nhật cuối ngày."
+    ],
+    "examples": [
+      "First, I check my tasks.",
+      "I review the model before lunch.",
+      "I send an update at the end of the day."
+    ],
+    "commonError": {
+      "original": "I review model before the lunch.",
+      "correction": "I review the model before lunch."
+    },
+    "transfer": "Explain what changes in your routine on a busy day.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What do you do last?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-009",
+    "day": 9,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "daily",
+    "title": "Order lunch",
+    "titleVi": "Gọi món trưa",
+    "goal": "I can order lunch in a short exchange.",
+    "warmup": "What would you like?",
+    "turns": [
+      "What would you like?",
+      "Do you want it spicy?",
+      "Will you eat here?",
+      "What would you say if the rice is sold out?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'd like the rice, please.",
+        "meaningVi": "Cho tôi món cơm nhé.",
+        "example": "I'd like the rice, please."
+      },
+      {
+        "phrase": "Is this spicy?",
+        "meaningVi": "Món này có cay không?",
+        "example": "Is this spicy?"
+      },
+      {
+        "phrase": "Could I get that to go?",
+        "meaningVi": "Tôi có thể lấy mang đi không?",
+        "example": "Could I get that to go?"
+      }
+    ],
+    "recallPrompts": [
+      "Cho tôi món cơm nhé.",
+      "Món này có cay không?",
+      "Tôi có thể lấy mang đi không?"
+    ],
+    "examples": [
+      "I'd like the rice, please.",
+      "Is this spicy?",
+      "Could I get that to go?"
+    ],
+    "commonError": {
+      "original": "I like a rice, please.",
+      "correction": "I'd like the rice, please."
+    },
+    "transfer": "Order a different meal and ask for a drink.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What would you say if the rice is sold out?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-010",
+    "day": 10,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "office",
+    "title": "Ask for help",
+    "titleVi": "Xin hỗ trợ",
+    "goal": "I can ask for help in a short exchange.",
+    "warmup": "How would you get my attention?",
+    "turns": [
+      "How would you get my attention?",
+      "Which step are you stuck on?",
+      "Do you need an example?",
+      "What will you do after I show you?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Do you have a minute?",
+        "meaningVi": "Bạn có rảnh một phút không?",
+        "example": "Do you have a minute?"
+      },
+      {
+        "phrase": "I'm stuck on this step.",
+        "meaningVi": "Tôi đang vướng ở bước này.",
+        "example": "I'm stuck on this step."
+      },
+      {
+        "phrase": "Could you show me once?",
+        "meaningVi": "Bạn làm mẫu một lần được không?",
+        "example": "Could you show me once?"
+      }
+    ],
+    "recallPrompts": [
+      "Bạn có rảnh một phút không?",
+      "Tôi đang vướng ở bước này.",
+      "Bạn làm mẫu một lần được không?"
+    ],
+    "examples": [
+      "Do you have a minute?",
+      "I'm stuck on this step.",
+      "Could you show me once?"
+    ],
+    "commonError": {
+      "original": "Can you explain me this?",
+      "correction": "Can you explain this to me?"
+    },
+    "transfer": "Ask a busy colleague for help later today.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What will you do after I show you?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-011",
+    "day": 11,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "reflex",
+    "title": "Confirm a time",
+    "titleVi": "Xác nhận giờ",
+    "goal": "I can confirm a time in a short exchange.",
+    "warmup": "What time did you hear first?",
+    "turns": [
+      "What time did you hear first?",
+      "Is 2:30 convenient?",
+      "Can you offer 3:00 instead?",
+      "How will you confirm the new time?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Is that at half past two?",
+        "meaningVi": "Có phải lúc hai giờ rưỡi không?",
+        "example": "Is that at half past two?"
+      },
+      {
+        "phrase": "Does three work for you?",
+        "meaningVi": "Ba giờ có tiện cho bạn không?",
+        "example": "Does three work for you?"
+      },
+      {
+        "phrase": "I'll be there at three.",
+        "meaningVi": "Tôi sẽ có mặt lúc ba giờ.",
+        "example": "I'll be there at three."
+      }
+    ],
+    "recallPrompts": [
+      "Có phải lúc hai giờ rưỡi không?",
+      "Ba giờ có tiện cho bạn không?",
+      "Tôi sẽ có mặt lúc ba giờ."
+    ],
+    "examples": [
+      "Is that at half past two?",
+      "Does three work for you?",
+      "I'll be there at three."
+    ],
+    "commonError": {
+      "original": "I will be there in three o'clock.",
+      "correction": "I'll be there at three."
+    },
+    "transfer": "Reschedule a call from 9:15 to 10:00.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How will you confirm the new time?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-012",
+    "day": 12,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "meeting",
+    "title": "Request a brief check-in",
+    "titleVi": "Hẹn trao đổi ngắn",
+    "goal": "I can request a brief check-in in a short exchange.",
+    "warmup": "Why do you need to talk?",
+    "turns": [
+      "Why do you need to talk?",
+      "How much time do you need?",
+      "When are you free?",
+      "How would you close the request politely?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Could we have a quick check-in?",
+        "meaningVi": "Mình trao đổi nhanh được không?",
+        "example": "Could we have a quick check-in?"
+      },
+      {
+        "phrase": "I need ten minutes.",
+        "meaningVi": "Tôi cần mười phút.",
+        "example": "I need ten minutes."
+      },
+      {
+        "phrase": "I'm free after lunch.",
+        "meaningVi": "Tôi rảnh sau giờ trưa.",
+        "example": "I'm free after lunch."
+      }
+    ],
+    "recallPrompts": [
+      "Mình trao đổi nhanh được không?",
+      "Tôi cần mười phút.",
+      "Tôi rảnh sau giờ trưa."
+    ],
+    "examples": [
+      "Could we have a quick check-in?",
+      "I need ten minutes.",
+      "I'm free after lunch."
+    ],
+    "commonError": {
+      "original": "I am free after the lunch.",
+      "correction": "I'm free after lunch."
+    },
+    "transfer": "Invite two teammates to a short check-in tomorrow.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How would you close the request politely?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-013",
+    "day": 13,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "daily",
+    "title": "Make an appointment",
+    "titleVi": "Đặt lịch hẹn",
+    "goal": "I can make an appointment in a short exchange.",
+    "warmup": "What are you calling to book?",
+    "turns": [
+      "What are you calling to book?",
+      "Which day is good for you?",
+      "What if Friday is full?",
+      "How can I send the details?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'd like to book an appointment.",
+        "meaningVi": "Tôi muốn đặt lịch hẹn.",
+        "example": "I'd like to book an appointment."
+      },
+      {
+        "phrase": "Is Friday morning available?",
+        "meaningVi": "Sáng thứ Sáu còn lịch không?",
+        "example": "Is Friday morning available?"
+      },
+      {
+        "phrase": "Could you text me the details?",
+        "meaningVi": "Bạn nhắn thông tin cho tôi được không?",
+        "example": "Could you text me the details?"
+      }
+    ],
+    "recallPrompts": [
+      "Tôi muốn đặt lịch hẹn.",
+      "Sáng thứ Sáu còn lịch không?",
+      "Bạn nhắn thông tin cho tôi được không?"
+    ],
+    "examples": [
+      "I'd like to book an appointment.",
+      "Is Friday morning available?",
+      "Could you text me the details?"
+    ],
+    "commonError": {
+      "original": "In Friday morning OK?",
+      "correction": "Is Friday morning available?"
+    },
+    "transfer": "Move an existing appointment to next week.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How can I send the details?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-014",
+    "day": 14,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "review",
+    "title": "Handle a routine change",
+    "titleVi": "Xử lý thay đổi lịch",
+    "goal": "I can handle a routine change in a short exchange.",
+    "warmup": "What changed in your schedule?",
+    "turns": [
+      "What changed in your schedule?",
+      "Who needs to know?",
+      "Which time can you offer?",
+      "How can you check the new details?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Do you have a minute?",
+        "meaningVi": "Bạn có rảnh một phút không?",
+        "example": "Do you have a minute?"
+      },
+      {
+        "phrase": "Does three work for you?",
+        "meaningVi": "Ba giờ có tiện cho bạn không?",
+        "example": "Does three work for you?"
+      },
+      {
+        "phrase": "Could you text me the details?",
+        "meaningVi": "Bạn nhắn thông tin cho tôi được không?",
+        "example": "Could you text me the details?"
+      }
+    ],
+    "recallPrompts": [
+      "Bạn có rảnh một phút không?",
+      "Ba giờ có tiện cho bạn không?",
+      "Bạn nhắn thông tin cho tôi được không?"
+    ],
+    "examples": [
+      "Do you have a minute?",
+      "Does three work for you?",
+      "Could you text me the details?"
+    ],
+    "commonError": {
+      "original": "Please text to me the details.",
+      "correction": "Please text me the details."
+    },
+    "transfer": "Ask for ten minutes to review a new task after lunch.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How can you check the new details?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-015",
+    "day": 15,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "bim",
+    "title": "Model or drawing?",
+    "titleVi": "Mô hình hay bản vẽ?",
+    "goal": "I can model or drawing? in a short exchange.",
+    "warmup": "Which file is the model?",
+    "turns": [
+      "Which file is the model?",
+      "What does the drawing show?",
+      "Where is the plan view?",
+      "Which file would you open first for me?"
+    ],
+    "phrases": [
+      {
+        "phrase": "This is the model.",
+        "meaningVi": "Đây là mô hình.",
+        "example": "This is the model."
+      },
+      {
+        "phrase": "The drawing shows the plan.",
+        "meaningVi": "Bản vẽ thể hiện mặt bằng.",
+        "example": "The drawing shows the plan."
+      },
+      {
+        "phrase": "Let me open the sheet.",
+        "meaningVi": "Để tôi mở tờ bản vẽ.",
+        "example": "Let me open the sheet."
+      }
+    ],
+    "recallPrompts": [
+      "Đây là mô hình.",
+      "Bản vẽ thể hiện mặt bằng.",
+      "Để tôi mở tờ bản vẽ."
+    ],
+    "examples": [
+      "This is the model.",
+      "The drawing shows the plan.",
+      "Let me open the sheet."
+    ],
+    "commonError": {
+      "original": "This are the drawing.",
+      "correction": "This is the drawing."
+    },
+    "transfer": "Explain which file a teammate should check to see a floor plan.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Which file would you open first for me?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-016",
+    "day": 16,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "daily",
+    "title": "Describe where things are",
+    "titleVi": "Mô tả vị trí đồ vật",
+    "goal": "I can describe where things are in a short exchange.",
+    "warmup": "Where is the key?",
+    "turns": [
+      "Where is the key?",
+      "Which shelf is it on?",
+      "Is the bag above or below it?",
+      "How can I find the umbrella?"
+    ],
+    "phrases": [
+      {
+        "phrase": "It's next to the door.",
+        "meaningVi": "Nó ở cạnh cửa.",
+        "example": "It's next to the door."
+      },
+      {
+        "phrase": "It's on the top shelf.",
+        "meaningVi": "Nó ở ngăn trên cùng.",
+        "example": "It's on the top shelf."
+      },
+      {
+        "phrase": "Look under the desk.",
+        "meaningVi": "Nhìn dưới bàn nhé.",
+        "example": "Look under the desk."
+      }
+    ],
+    "recallPrompts": [
+      "Nó ở cạnh cửa.",
+      "Nó ở ngăn trên cùng.",
+      "Nhìn dưới bàn nhé."
+    ],
+    "examples": [
+      "It's next to the door.",
+      "It's on the top shelf.",
+      "Look under the desk."
+    ],
+    "commonError": {
+      "original": "It is in the top shelf.",
+      "correction": "It is on the top shelf."
+    },
+    "transfer": "Help someone find a charger and a notebook in a room.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How can I find the umbrella?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-017",
+    "day": 17,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "office",
+    "title": "Name a level and view",
+    "titleVi": "Nêu tầng và chế độ xem",
+    "goal": "I can name a level and view in a short exchange.",
+    "warmup": "What level should I open?",
+    "turns": [
+      "What level should I open?",
+      "Which view do I need?",
+      "Which area should I zoom in on?",
+      "What do I open if that view is missing?"
+    ],
+    "phrases": [
+      {
+        "phrase": "It's on Level Two.",
+        "meaningVi": "Nó nằm ở tầng hai.",
+        "example": "It's on Level Two."
+      },
+      {
+        "phrase": "Open the plan view.",
+        "meaningVi": "Mở mặt bằng.",
+        "example": "Open the plan view."
+      },
+      {
+        "phrase": "Zoom in on the entrance.",
+        "meaningVi": "Phóng to khu vực lối vào.",
+        "example": "Zoom in on the entrance."
+      }
+    ],
+    "recallPrompts": [
+      "Nó nằm ở tầng hai.",
+      "Mở mặt bằng.",
+      "Phóng to khu vực lối vào."
+    ],
+    "examples": [
+      "It's on Level Two.",
+      "Open the plan view.",
+      "Zoom in on the entrance."
+    ],
+    "commonError": {
+      "original": "It is in Level Two.",
+      "correction": "It is on Level Two."
+    },
+    "transfer": "Guide a colleague to a different level and a specific room.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What do I open if that view is missing?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-018",
+    "day": 18,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "reflex",
+    "title": "Follow a grid reference",
+    "titleVi": "Nghe tham chiếu trục",
+    "goal": "I can follow a grid reference in a short exchange.",
+    "warmup": "Which two grids surround the area?",
+    "turns": [
+      "Which two grids surround the area?",
+      "What grid number did you hear?",
+      "Did I say B or D?",
+      "Can you repeat the full location?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Between grids A and B.",
+        "meaningVi": "Nằm giữa trục A và B.",
+        "example": "Between grids A and B."
+      },
+      {
+        "phrase": "At grid line four.",
+        "meaningVi": "Tại đường trục số bốn.",
+        "example": "At grid line four."
+      },
+      {
+        "phrase": "Can you confirm the grid?",
+        "meaningVi": "Bạn xác nhận trục được không?",
+        "example": "Can you confirm the grid?"
+      }
+    ],
+    "recallPrompts": [
+      "Nằm giữa trục A và B.",
+      "Tại đường trục số bốn.",
+      "Bạn xác nhận trục được không?"
+    ],
+    "examples": [
+      "Between grids A and B.",
+      "At grid line four.",
+      "Can you confirm the grid?"
+    ],
+    "commonError": {
+      "original": "In grid A and B.",
+      "correction": "Between grids A and B."
+    },
+    "transfer": "Give a different grid reference and ask your partner to repeat it.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Can you repeat the full location?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-019",
+    "day": 19,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "meeting",
+    "title": "Report a dimension",
+    "titleVi": "Báo kích thước",
+    "goal": "I can report a dimension in a short exchange.",
+    "warmup": "How wide is it?",
+    "turns": [
+      "How wide is it?",
+      "Do the dimensions match?",
+      "Are the units the same?",
+      "What will you check first?"
+    ],
+    "phrases": [
+      {
+        "phrase": "It's about two metres wide.",
+        "meaningVi": "Nó rộng khoảng hai mét.",
+        "example": "It's about two metres wide."
+      },
+      {
+        "phrase": "The dimensions don't match.",
+        "meaningVi": "Kích thước không khớp.",
+        "example": "The dimensions don't match."
+      },
+      {
+        "phrase": "I'll check the units.",
+        "meaningVi": "Tôi sẽ kiểm tra đơn vị.",
+        "example": "I'll check the units."
+      }
+    ],
+    "recallPrompts": [
+      "Nó rộng khoảng hai mét.",
+      "Kích thước không khớp.",
+      "Tôi sẽ kiểm tra đơn vị."
+    ],
+    "examples": [
+      "It's about two metres wide.",
+      "The dimensions don't match.",
+      "I'll check the units."
+    ],
+    "commonError": {
+      "original": "It's about two metre wide.",
+      "correction": "It's about two metres wide."
+    },
+    "transfer": "Point out one difference between two sample drawings.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What will you check first?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-020",
+    "day": 20,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "daily",
+    "title": "Describe something lost",
+    "titleVi": "Mô tả đồ thất lạc",
+    "goal": "I can describe something lost in a short exchange.",
+    "warmup": "What did you lose?",
+    "turns": [
+      "What did you lose?",
+      "What does it look like?",
+      "Where did you last see it?",
+      "Is there anything inside that identifies it?"
+    ],
+    "phrases": [
+      {
+        "phrase": "It's a small black bag.",
+        "meaningVi": "Đó là một chiếc túi đen nhỏ.",
+        "example": "It's a small black bag."
+      },
+      {
+        "phrase": "It has a silver zip.",
+        "meaningVi": "Nó có khóa kéo bạc.",
+        "example": "It has a silver zip."
+      },
+      {
+        "phrase": "I left it near the entrance.",
+        "meaningVi": "Tôi để quên nó gần lối vào.",
+        "example": "I left it near the entrance."
+      }
+    ],
+    "recallPrompts": [
+      "Đó là một chiếc túi đen nhỏ.",
+      "Nó có khóa kéo bạc.",
+      "Tôi để quên nó gần lối vào."
+    ],
+    "examples": [
+      "It's a small black bag.",
+      "It has a silver zip.",
+      "I left it near the entrance."
+    ],
+    "commonError": {
+      "original": "It's a black small bag.",
+      "correction": "It's a small black bag."
+    },
+    "transfer": "Describe a lost bottle without using its brand name.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Is there anything inside that identifies it?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-021",
+    "day": 21,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "review",
+    "title": "Locate and describe",
+    "titleVi": "Xác định vị trí và mô tả",
+    "goal": "I can locate and describe in a short exchange.",
+    "warmup": "Which view shows the opening?",
+    "turns": [
+      "Which view shows the opening?",
+      "Where is the opening?",
+      "How wide is it?",
+      "How would you describe an opening on another level?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Open the plan view.",
+        "meaningVi": "Mở mặt bằng.",
+        "example": "Open the plan view."
+      },
+      {
+        "phrase": "It's next to the door.",
+        "meaningVi": "Nó ở cạnh cửa.",
+        "example": "It's next to the door."
+      },
+      {
+        "phrase": "It's about two metres wide.",
+        "meaningVi": "Nó rộng khoảng hai mét.",
+        "example": "It's about two metres wide."
+      }
+    ],
+    "recallPrompts": [
+      "Mở mặt bằng.",
+      "Nó ở cạnh cửa.",
+      "Nó rộng khoảng hai mét."
+    ],
+    "examples": [
+      "Open the plan view.",
+      "It's next to the door.",
+      "It's about two metres wide."
+    ],
+    "commonError": {
+      "original": "It's next the door.",
+      "correction": "It's next to the door."
+    },
+    "transfer": "Describe an object and locate it using two public-safe references.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How would you describe an opening on another level?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-022",
+    "day": 22,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "bim",
+    "title": "Say what you finished",
+    "titleVi": "Báo phần đã xong",
+    "goal": "I can say what you finished in a short exchange.",
+    "warmup": "What did you update?",
+    "turns": [
+      "What did you update?",
+      "When did you check it?",
+      "Did you send the file?",
+      "Is anything still open?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I updated the model.",
+        "meaningVi": "Tôi đã cập nhật mô hình.",
+        "example": "I updated the model."
+      },
+      {
+        "phrase": "I checked the dimensions.",
+        "meaningVi": "Tôi đã kiểm tra kích thước.",
+        "example": "I checked the dimensions."
+      },
+      {
+        "phrase": "I sent the file yesterday.",
+        "meaningVi": "Tôi đã gửi tệp hôm qua.",
+        "example": "I sent the file yesterday."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi đã cập nhật mô hình.",
+      "Tôi đã kiểm tra kích thước.",
+      "Tôi đã gửi tệp hôm qua."
+    ],
+    "examples": [
+      "I updated the model.",
+      "I checked the dimensions.",
+      "I sent the file yesterday."
+    ],
+    "commonError": {
+      "original": "I send the file yesterday.",
+      "correction": "I sent the file yesterday."
+    },
+    "transfer": "Give a two-sentence update about work you finished last week.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Is anything still open?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-023",
+    "day": 23,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "daily",
+    "title": "Talk about yesterday",
+    "titleVi": "Kể về hôm qua",
+    "goal": "I can talk about yesterday in a short exchange.",
+    "warmup": "Where did you go?",
+    "turns": [
+      "Where did you go?",
+      "What did you buy?",
+      "When did you get home?",
+      "Did you do anything unusual?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I went to the market.",
+        "meaningVi": "Tôi đã đi chợ.",
+        "example": "I went to the market."
+      },
+      {
+        "phrase": "I bought some fruit.",
+        "meaningVi": "Tôi đã mua ít trái cây.",
+        "example": "I bought some fruit."
+      },
+      {
+        "phrase": "I got home late.",
+        "meaningVi": "Tôi về nhà muộn.",
+        "example": "I got home late."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi đã đi chợ.",
+      "Tôi đã mua ít trái cây.",
+      "Tôi về nhà muộn."
+    ],
+    "examples": [
+      "I went to the market.",
+      "I bought some fruit.",
+      "I got home late."
+    ],
+    "commonError": {
+      "original": "I did went to the market.",
+      "correction": "I went to the market."
+    },
+    "transfer": "Tell a friend two things you did on Saturday.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Did you do anything unusual?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-024",
+    "day": 24,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "office",
+    "title": "Say what is in progress",
+    "titleVi": "Nói việc đang làm",
+    "goal": "I can say what is in progress in a short exchange.",
+    "warmup": "What are you working on?",
+    "turns": [
+      "What are you working on?",
+      "Which part are you checking now?",
+      "Are you finished yet?",
+      "When can I see your work?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'm working on the model.",
+        "meaningVi": "Tôi đang làm mô hình.",
+        "example": "I'm working on the model."
+      },
+      {
+        "phrase": "I'm checking the door schedule.",
+        "meaningVi": "Tôi đang kiểm tra bảng thống kê cửa.",
+        "example": "I'm checking the door schedule."
+      },
+      {
+        "phrase": "I haven't finished yet.",
+        "meaningVi": "Tôi vẫn chưa xong.",
+        "example": "I haven't finished yet."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi đang làm mô hình.",
+      "Tôi đang kiểm tra bảng thống kê cửa.",
+      "Tôi vẫn chưa xong."
+    ],
+    "examples": [
+      "I'm working on the model.",
+      "I'm checking the door schedule.",
+      "I haven't finished yet."
+    ],
+    "commonError": {
+      "original": "I working on model.",
+      "correction": "I'm working on the model."
+    },
+    "transfer": "Tell a colleague what you are reviewing and what is still open.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘When can I see your work?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-025",
+    "day": 25,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "reflex",
+    "title": "Recognize past, now, and next",
+    "titleVi": "Phân biệt đã, đang, sẽ",
+    "goal": "I can recognize past, now, and next in a short exchange.",
+    "warmup": "Which task is already done?",
+    "turns": [
+      "Which task is already done?",
+      "What is happening now?",
+      "What will happen tomorrow?",
+      "Can you repeat all three updates in order?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I checked it yesterday.",
+        "meaningVi": "Tôi đã kiểm tra hôm qua.",
+        "example": "I checked it yesterday."
+      },
+      {
+        "phrase": "I'm checking it now.",
+        "meaningVi": "Tôi đang kiểm tra.",
+        "example": "I'm checking it now."
+      },
+      {
+        "phrase": "I'll check it tomorrow.",
+        "meaningVi": "Mai tôi sẽ kiểm tra.",
+        "example": "I'll check it tomorrow."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi đã kiểm tra hôm qua.",
+      "Tôi đang kiểm tra.",
+      "Mai tôi sẽ kiểm tra."
+    ],
+    "examples": [
+      "I checked it yesterday.",
+      "I'm checking it now.",
+      "I'll check it tomorrow."
+    ],
+    "commonError": {
+      "original": "I am check it now.",
+      "correction": "I'm checking it now."
+    },
+    "transfer": "Give three short updates using yesterday, now, and tomorrow.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Can you repeat all three updates in order?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-026",
+    "day": 26,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "meeting",
+    "title": "Say what you will do next",
+    "titleVi": "Nêu việc sẽ làm",
+    "goal": "I can say what you will do next in a short exchange.",
+    "warmup": "What will you send?",
+    "turns": [
+      "What will you send?",
+      "When will you send it?",
+      "Who will you check with?",
+      "What will you promise if you need more time?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'll send the updated model tomorrow.",
+        "meaningVi": "Mai tôi sẽ gửi mô hình đã cập nhật.",
+        "example": "I'll send the updated model tomorrow."
+      },
+      {
+        "phrase": "I'll check with the team.",
+        "meaningVi": "Tôi sẽ hỏi lại nhóm.",
+        "example": "I'll check with the team."
+      },
+      {
+        "phrase": "I'll let you know by noon.",
+        "meaningVi": "Tôi sẽ báo trước trưa.",
+        "example": "I'll let you know by noon."
+      }
+    ],
+    "recallPrompts": [
+      "Mai tôi sẽ gửi mô hình đã cập nhật.",
+      "Tôi sẽ hỏi lại nhóm.",
+      "Tôi sẽ báo trước trưa."
+    ],
+    "examples": [
+      "I'll send the updated model tomorrow.",
+      "I'll check with the team.",
+      "I'll let you know by noon."
+    ],
+    "commonError": {
+      "original": "I will to send it tomorrow.",
+      "correction": "I'll send it tomorrow."
+    },
+    "transfer": "Close a meeting with one action and a clear delivery time.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What will you promise if you need more time?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-027",
+    "day": 27,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "daily",
+    "title": "Make plans for the weekend",
+    "titleVi": "Lên kế hoạch cuối tuần",
+    "goal": "I can make plans for the weekend in a short exchange.",
+    "warmup": "Who are you seeing?",
+    "turns": [
+      "Who are you seeing?",
+      "What time are you meeting?",
+      "How might you get there?",
+      "What will you do if it rains?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'm going to visit a friend.",
+        "meaningVi": "Tôi định thăm một người bạn.",
+        "example": "I'm going to visit a friend."
+      },
+      {
+        "phrase": "We're meeting at ten.",
+        "meaningVi": "Chúng tôi gặp lúc mười giờ.",
+        "example": "We're meeting at ten."
+      },
+      {
+        "phrase": "I might take the bus.",
+        "meaningVi": "Có lẽ tôi sẽ đi xe buýt.",
+        "example": "I might take the bus."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi định thăm một người bạn.",
+      "Chúng tôi gặp lúc mười giờ.",
+      "Có lẽ tôi sẽ đi xe buýt."
+    ],
+    "examples": [
+      "I'm going to visit a friend.",
+      "We're meeting at ten.",
+      "I might take the bus."
+    ],
+    "commonError": {
+      "original": "We meeting at ten.",
+      "correction": "We're meeting at ten."
+    },
+    "transfer": "Invite someone to a weekend activity and suggest a time.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What will you do if it rains?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-028",
+    "day": 28,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "review",
+    "title": "Recap past, now, next",
+    "titleVi": "Ôn tiến độ theo thời gian",
+    "goal": "I can recap past, now, next in a short exchange.",
+    "warmup": "What did you complete?",
+    "turns": [
+      "What did you complete?",
+      "What is still open?",
+      "What is your next action?",
+      "When will your lead hear from you?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I checked the dimensions.",
+        "meaningVi": "Tôi đã kiểm tra kích thước.",
+        "example": "I checked the dimensions."
+      },
+      {
+        "phrase": "I haven't finished yet.",
+        "meaningVi": "Tôi vẫn chưa xong.",
+        "example": "I haven't finished yet."
+      },
+      {
+        "phrase": "I'll let you know by noon.",
+        "meaningVi": "Tôi sẽ báo trước trưa.",
+        "example": "I'll let you know by noon."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi đã kiểm tra kích thước.",
+      "Tôi vẫn chưa xong.",
+      "Tôi sẽ báo trước trưa."
+    ],
+    "examples": [
+      "I checked the dimensions.",
+      "I haven't finished yet.",
+      "I'll let you know by noon."
+    ],
+    "commonError": {
+      "original": "I haven't finish yet.",
+      "correction": "I haven't finished yet."
+    },
+    "transfer": "Give a 20-second status update without reading the sample.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘When will your lead hear from you?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-029",
+    "day": 29,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "review",
+    "title": "Review the first month",
+    "titleVi": "Ôn tháng đầu",
+    "goal": "I can review the first month in a short exchange.",
+    "warmup": "How do you ask for a repeat?",
+    "turns": [
+      "How do you ask for a repeat?",
+      "Which file is current?",
+      "What problem did you notice?",
+      "Who should you tell about it?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Which version should I use?",
+        "meaningVi": "Tôi nên dùng phiên bản nào?",
+        "example": "Which version should I use?"
+      },
+      {
+        "phrase": "Could you say that again?",
+        "meaningVi": "Bạn nói lại được không?",
+        "example": "Could you say that again?"
+      },
+      {
+        "phrase": "The dimensions don't match.",
+        "meaningVi": "Kích thước không khớp.",
+        "example": "The dimensions don't match."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi nên dùng phiên bản nào?",
+      "Bạn nói lại được không?",
+      "Kích thước không khớp."
+    ],
+    "examples": [
+      "Which version should I use?",
+      "Could you say that again?",
+      "The dimensions don't match."
+    ],
+    "commonError": {
+      "original": "Which version I should use?",
+      "correction": "Which version should I use?"
+    },
+    "transfer": "Ask for the right file, then describe a small issue in it.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Who should you tell about it?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-030",
+    "day": 30,
+    "phase": 1,
+    "band": "A1–A2",
+    "category": "checkpoint",
+    "title": "Day 30 checkpoint",
+    "titleVi": "Kiểm tra ngày 30",
+    "goal": "I can day 30 checkpoint in a short exchange.",
+    "warmup": "Can you introduce yourself and your role?",
+    "turns": [
+      "Can you introduce yourself and your role?",
+      "Can you confirm a meeting time you heard?",
+      "Can you locate an opening in a drawing?",
+      "Can you summarize what you finished and what comes next?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I work with a design team.",
+        "meaningVi": "Tôi làm cùng một nhóm thiết kế.",
+        "example": "I work with a design team."
+      },
+      {
+        "phrase": "It's on Level Two.",
+        "meaningVi": "Nó nằm ở tầng hai.",
+        "example": "It's on Level Two."
+      },
+      {
+        "phrase": "I'll send the updated model tomorrow.",
+        "meaningVi": "Mai tôi sẽ gửi mô hình đã cập nhật.",
+        "example": "I'll send the updated model tomorrow."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi làm cùng một nhóm thiết kế.",
+      "Nó nằm ở tầng hai.",
+      "Mai tôi sẽ gửi mô hình đã cập nhật."
+    ],
+    "examples": [
+      "I work with a design team.",
+      "It's on Level Two.",
+      "I'll send the updated model tomorrow."
+    ],
+    "commonError": {
+      "original": "Yesterday I was send the model.",
+      "correction": "I sent the model yesterday."
+    },
+    "transfer": "Repeat the checkpoint with different times and grid lines without reading the examples.",
+    "checkpoint": true,
+    "selfCheck": "I can respond to “‘Can you summarize what you finished and what comes next?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-031",
+    "day": 31,
+    "phase": 2,
+    "band": "A2",
+    "category": "bim",
+    "title": "Accept a task",
+    "titleVi": "Nhận đầu việc",
+    "goal": "I can accept a task in a short exchange.",
+    "warmup": "Which task will you take?",
+    "turns": [
+      "Which task will you take?",
+      "What should come first?",
+      "When is the result needed?",
+      "How would you confirm the task back to me?"
+    ],
+    "phrases": [
+      {
+        "phrase": "What should I work on first?",
+        "meaningVi": "Tôi nên làm việc nào trước?",
+        "example": "What should I work on first?"
+      },
+      {
+        "phrase": "I'll take the model check.",
+        "meaningVi": "Tôi sẽ phụ trách kiểm tra mô hình.",
+        "example": "I'll take the model check."
+      },
+      {
+        "phrase": "When do you need it?",
+        "meaningVi": "Bạn cần khi nào?",
+        "example": "When do you need it?"
+      }
+    ],
+    "recallPrompts": [
+      "Tôi nên làm việc nào trước?",
+      "Tôi sẽ phụ trách kiểm tra mô hình.",
+      "Bạn cần khi nào?"
+    ],
+    "examples": [
+      "What should I work on first?",
+      "I'll take the model check.",
+      "When do you need it?"
+    ],
+    "commonError": {
+      "original": "When you need it?",
+      "correction": "When do you need it?"
+    },
+    "transfer": "Accept a task and confirm its priority and deadline.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How would you confirm the task back to me?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-032",
+    "day": 32,
+    "phase": 2,
+    "band": "A2",
+    "category": "daily",
+    "title": "Return an item",
+    "titleVi": "Trả một món hàng",
+    "goal": "I can return an item in a short exchange.",
+    "warmup": "What are you returning?",
+    "turns": [
+      "What are you returning?",
+      "Do you have a receipt?",
+      "Why are you returning it?",
+      "Would you prefer a refund or an exchange?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'd like to return this.",
+        "meaningVi": "Tôi muốn trả món này.",
+        "example": "I'd like to return this."
+      },
+      {
+        "phrase": "I have the receipt.",
+        "meaningVi": "Tôi có hóa đơn.",
+        "example": "I have the receipt."
+      },
+      {
+        "phrase": "Could I exchange it?",
+        "meaningVi": "Tôi đổi món này được không?",
+        "example": "Could I exchange it?"
+      }
+    ],
+    "recallPrompts": [
+      "Tôi muốn trả món này.",
+      "Tôi có hóa đơn.",
+      "Tôi đổi món này được không?"
+    ],
+    "examples": [
+      "I'd like to return this.",
+      "I have the receipt.",
+      "Could I exchange it?"
+    ],
+    "commonError": {
+      "original": "I'd like return it.",
+      "correction": "I'd like to return it."
+    },
+    "transfer": "Ask to exchange a shirt for a larger one.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Would you prefer a refund or an exchange?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-033",
+    "day": 33,
+    "phase": 2,
+    "band": "A2",
+    "category": "office",
+    "title": "Follow instructions",
+    "titleVi": "Làm theo hướng dẫn",
+    "goal": "I can follow instructions in a short exchange.",
+    "warmup": "Which file do you start with?",
+    "turns": [
+      "Which file do you start with?",
+      "What do you do before editing?",
+      "Where does the copy go?",
+      "Can you repeat the order to me?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Start with the shared file.",
+        "meaningVi": "Bắt đầu từ tệp dùng chung.",
+        "example": "Start with the shared file."
+      },
+      {
+        "phrase": "Save a copy first.",
+        "meaningVi": "Lưu một bản sao trước.",
+        "example": "Save a copy first."
+      },
+      {
+        "phrase": "Let me check the steps.",
+        "meaningVi": "Để tôi kiểm tra lại các bước.",
+        "example": "Let me check the steps."
+      }
+    ],
+    "recallPrompts": [
+      "Bắt đầu từ tệp dùng chung.",
+      "Lưu một bản sao trước.",
+      "Để tôi kiểm tra lại các bước."
+    ],
+    "examples": [
+      "Start with the shared file.",
+      "Save a copy first.",
+      "Let me check the steps."
+    ],
+    "commonError": {
+      "original": "Save a copy firstly before.",
+      "correction": "Save a copy first."
+    },
+    "transfer": "Explain the order for reviewing and sending a sample file.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Can you repeat the order to me?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-034",
+    "day": 34,
+    "phase": 2,
+    "band": "A2",
+    "category": "reflex",
+    "title": "Clarify a short instruction",
+    "titleVi": "Làm rõ chỉ dẫn ngắn",
+    "goal": "I can clarify a short instruction in a short exchange.",
+    "warmup": "What is unclear in my instruction?",
+    "turns": [
+      "What is unclear in my instruction?",
+      "Does the task cover every floor?",
+      "Which floor did I mention?",
+      "How would you ask what to exclude?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Do you mean the whole model?",
+        "meaningVi": "Ý bạn là toàn bộ mô hình à?",
+        "example": "Do you mean the whole model?"
+      },
+      {
+        "phrase": "Only the first floor?",
+        "meaningVi": "Chỉ tầng một thôi à?",
+        "example": "Only the first floor?"
+      },
+      {
+        "phrase": "Could you be more specific?",
+        "meaningVi": "Bạn nói cụ thể hơn được không?",
+        "example": "Could you be more specific?"
+      }
+    ],
+    "recallPrompts": [
+      "Ý bạn là toàn bộ mô hình à?",
+      "Chỉ tầng một thôi à?",
+      "Bạn nói cụ thể hơn được không?"
+    ],
+    "examples": [
+      "Do you mean the whole model?",
+      "Only the first floor?",
+      "Could you be more specific?"
+    ],
+    "commonError": {
+      "original": "Do you means the first floor?",
+      "correction": "Do you mean the first floor?"
+    },
+    "transfer": "Ask whether to check only the main entrance or every entrance.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How would you ask what to exclude?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-035",
+    "day": 35,
+    "phase": 2,
+    "band": "A2",
+    "category": "meeting",
+    "title": "Confirm a file version",
+    "titleVi": "Xác nhận phiên bản tệp",
+    "goal": "I can confirm a file version in a short exchange.",
+    "warmup": "Which version do you have?",
+    "turns": [
+      "Which version do you have?",
+      "Is it the latest revision?",
+      "Where is the Monday file?",
+      "How do you confirm the agreed version?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Which version should I use?",
+        "meaningVi": "Tôi nên dùng phiên bản nào?",
+        "example": "Which version should I use?"
+      },
+      {
+        "phrase": "Is this the latest revision?",
+        "meaningVi": "Đây có phải bản sửa đổi mới nhất không?",
+        "example": "Is this the latest revision?"
+      },
+      {
+        "phrase": "I'll use the file from Monday.",
+        "meaningVi": "Tôi sẽ dùng tệp hôm thứ Hai.",
+        "example": "I'll use the file from Monday."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi nên dùng phiên bản nào?",
+      "Đây có phải bản sửa đổi mới nhất không?",
+      "Tôi sẽ dùng tệp hôm thứ Hai."
+    ],
+    "examples": [
+      "Which version should I use?",
+      "Is this the latest revision?",
+      "I'll use the file from Monday."
+    ],
+    "commonError": {
+      "original": "It's the most latest version.",
+      "correction": "It's the latest version."
+    },
+    "transfer": "Ask what to use when two files have similar names.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How do you confirm the agreed version?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-036",
+    "day": 36,
+    "phase": 2,
+    "band": "A2",
+    "category": "daily",
+    "title": "Ask for directions",
+    "titleVi": "Hỏi đường",
+    "goal": "I can ask for directions in a short exchange.",
+    "warmup": "Where do you want to go?",
+    "turns": [
+      "Where do you want to go?",
+      "Which way do you turn?",
+      "How far is it?",
+      "What landmark should I look for?"
+    ],
+    "phrases": [
+      {
+        "phrase": "How do I get to the station?",
+        "meaningVi": "Tôi đến ga bằng cách nào?",
+        "example": "How do I get to the station?"
+      },
+      {
+        "phrase": "Turn left at the lights.",
+        "meaningVi": "Rẽ trái ở đèn giao thông.",
+        "example": "Turn left at the lights."
+      },
+      {
+        "phrase": "Is it within walking distance?",
+        "meaningVi": "Có đi bộ tới được không?",
+        "example": "Is it within walking distance?"
+      }
+    ],
+    "recallPrompts": [
+      "Tôi đến ga bằng cách nào?",
+      "Rẽ trái ở đèn giao thông.",
+      "Có đi bộ tới được không?"
+    ],
+    "examples": [
+      "How do I get to the station?",
+      "Turn left at the lights.",
+      "Is it within walking distance?"
+    ],
+    "commonError": {
+      "original": "How I get to the station?",
+      "correction": "How do I get to the station?"
+    },
+    "transfer": "Give directions to a café using a landmark.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What landmark should I look for?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-037",
+    "day": 37,
+    "phase": 2,
+    "band": "A2",
+    "category": "review",
+    "title": "Confirm the scope",
+    "titleVi": "Ôn xác nhận phạm vi",
+    "goal": "I can confirm the scope in a short exchange.",
+    "warmup": "Which file is in scope?",
+    "turns": [
+      "Which file is in scope?",
+      "What is out of scope?",
+      "What must happen before editing?",
+      "When should the result be ready?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Do you mean the whole model?",
+        "meaningVi": "Ý bạn là toàn bộ mô hình à?",
+        "example": "Do you mean the whole model?"
+      },
+      {
+        "phrase": "When do you need it?",
+        "meaningVi": "Bạn cần khi nào?",
+        "example": "When do you need it?"
+      },
+      {
+        "phrase": "Save a copy first.",
+        "meaningVi": "Lưu một bản sao trước.",
+        "example": "Save a copy first."
+      }
+    ],
+    "recallPrompts": [
+      "Ý bạn là toàn bộ mô hình à?",
+      "Bạn cần khi nào?",
+      "Lưu một bản sao trước."
+    ],
+    "examples": [
+      "Do you mean the whole model?",
+      "When do you need it?",
+      "Save a copy first."
+    ],
+    "commonError": {
+      "original": "What time you need this?",
+      "correction": "What time do you need this?"
+    },
+    "transfer": "Read back a task assignment in your own words.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘When should the result be ready?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-038",
+    "day": 38,
+    "phase": 2,
+    "band": "A2",
+    "category": "bim",
+    "title": "Describe a revision",
+    "titleVi": "Mô tả thay đổi",
+    "goal": "I can describe a revision in a short exchange.",
+    "warmup": "What changed?",
+    "turns": [
+      "What changed?",
+      "Which direction did it move?",
+      "Where can I see the mark?",
+      "What should the reviewer check?"
+    ],
+    "phrases": [
+      {
+        "phrase": "The opening moved to the left.",
+        "meaningVi": "Ô mở đã dịch sang trái.",
+        "example": "The opening moved to the left."
+      },
+      {
+        "phrase": "This detail was revised.",
+        "meaningVi": "Chi tiết này đã được sửa.",
+        "example": "This detail was revised."
+      },
+      {
+        "phrase": "Please check the marked area.",
+        "meaningVi": "Vui lòng kiểm tra khu vực đã đánh dấu.",
+        "example": "Please check the marked area."
+      }
+    ],
+    "recallPrompts": [
+      "Ô mở đã dịch sang trái.",
+      "Chi tiết này đã được sửa.",
+      "Vui lòng kiểm tra khu vực đã đánh dấu."
+    ],
+    "examples": [
+      "The opening moved to the left.",
+      "This detail was revised.",
+      "Please check the marked area."
+    ],
+    "commonError": {
+      "original": "The opening moved to left.",
+      "correction": "The opening moved to the left."
+    },
+    "transfer": "Summarize a change to a sample door size and tell me where to look.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What should the reviewer check?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-039",
+    "day": 39,
+    "phase": 2,
+    "band": "A2",
+    "category": "daily",
+    "title": "Change a delivery time",
+    "titleVi": "Đổi giờ giao hàng",
+    "goal": "I can change a delivery time in a short exchange.",
+    "warmup": "When is the delivery due?",
+    "turns": [
+      "When is the delivery due?",
+      "Why do you need a change?",
+      "What day works instead?",
+      "Which time window should we confirm?"
+    ],
+    "phrases": [
+      {
+        "phrase": "My delivery is due this afternoon.",
+        "meaningVi": "Đơn của tôi dự kiến giao chiều nay.",
+        "example": "My delivery is due this afternoon."
+      },
+      {
+        "phrase": "Could you move it to tomorrow?",
+        "meaningVi": "Bạn dời sang mai được không?",
+        "example": "Could you move it to tomorrow?"
+      },
+      {
+        "phrase": "Please confirm the new window.",
+        "meaningVi": "Vui lòng xác nhận khung giờ mới.",
+        "example": "Please confirm the new window."
+      }
+    ],
+    "recallPrompts": [
+      "Đơn của tôi dự kiến giao chiều nay.",
+      "Bạn dời sang mai được không?",
+      "Vui lòng xác nhận khung giờ mới."
+    ],
+    "examples": [
+      "My delivery is due this afternoon.",
+      "Could you move it to tomorrow?",
+      "Please confirm the new window."
+    ],
+    "commonError": {
+      "original": "Could you move to tomorrow it?",
+      "correction": "Could you move it to tomorrow?"
+    },
+    "transfer": "Reschedule a delivery from morning to afternoon.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Which time window should we confirm?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-040",
+    "day": 40,
+    "phase": 2,
+    "band": "A2",
+    "category": "office",
+    "title": "Run a quality check",
+    "titleVi": "Rà soát chất lượng",
+    "goal": "I can run a quality check in a short exchange.",
+    "warmup": "What did you check?",
+    "turns": [
+      "What did you check?",
+      "Are the labels consistent?",
+      "Which reference is missing?",
+      "What did you compare it with?"
+    ],
+    "phrases": [
+      {
+        "phrase": "The labels are consistent.",
+        "meaningVi": "Các nhãn nhất quán.",
+        "example": "The labels are consistent."
+      },
+      {
+        "phrase": "One reference is missing.",
+        "meaningVi": "Thiếu một tham chiếu.",
+        "example": "One reference is missing."
+      },
+      {
+        "phrase": "I checked it against the drawing.",
+        "meaningVi": "Tôi đã đối chiếu với bản vẽ.",
+        "example": "I checked it against the drawing."
+      }
+    ],
+    "recallPrompts": [
+      "Các nhãn nhất quán.",
+      "Thiếu một tham chiếu.",
+      "Tôi đã đối chiếu với bản vẽ."
+    ],
+    "examples": [
+      "The labels are consistent.",
+      "One reference is missing.",
+      "I checked it against the drawing."
+    ],
+    "commonError": {
+      "original": "I checked it with against the drawing.",
+      "correction": "I checked it against the drawing."
+    },
+    "transfer": "Report one item that passed and one concern that needs checking.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What did you compare it with?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-041",
+    "day": 41,
+    "phase": 2,
+    "band": "A2",
+    "category": "reflex",
+    "title": "Notice missing information",
+    "titleVi": "Nhận ra thông tin còn thiếu",
+    "goal": "I can notice missing information in a short exchange.",
+    "warmup": "What information did you hear is missing?",
+    "turns": [
+      "What information did you hear is missing?",
+      "Where did you look?",
+      "What do you need from me?",
+      "Can you repeat the request in one sentence?"
+    ],
+    "phrases": [
+      {
+        "phrase": "The height isn't shown.",
+        "meaningVi": "Chưa thể hiện chiều cao.",
+        "example": "The height isn't shown."
+      },
+      {
+        "phrase": "I can't find the section.",
+        "meaningVi": "Tôi không tìm thấy mặt cắt.",
+        "example": "I can't find the section."
+      },
+      {
+        "phrase": "Could you send the missing detail?",
+        "meaningVi": "Bạn gửi chi tiết còn thiếu được không?",
+        "example": "Could you send the missing detail?"
+      }
+    ],
+    "recallPrompts": [
+      "Chưa thể hiện chiều cao.",
+      "Tôi không tìm thấy mặt cắt.",
+      "Bạn gửi chi tiết còn thiếu được không?"
+    ],
+    "examples": [
+      "The height isn't shown.",
+      "I can't find the section.",
+      "Could you send the missing detail?"
+    ],
+    "commonError": {
+      "original": "I can't found the section.",
+      "correction": "I can't find the section."
+    },
+    "transfer": "Ask for a missing width and say where you already looked.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Can you repeat the request in one sentence?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-042",
+    "day": 42,
+    "phase": 2,
+    "band": "A2",
+    "category": "meeting",
+    "title": "Report a model issue",
+    "titleVi": "Báo vấn đề trong mô hình",
+    "goal": "I can report a model issue in a short exchange.",
+    "warmup": "What did you find?",
+    "turns": [
+      "What did you find?",
+      "Where did you find it?",
+      "How many views show the issue?",
+      "What would you ask the group to verify?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I found an issue on Level Three.",
+        "meaningVi": "Tôi phát hiện vấn đề ở tầng ba.",
+        "example": "I found an issue on Level Three."
+      },
+      {
+        "phrase": "It affects two views.",
+        "meaningVi": "Vấn đề ảnh hưởng hai chế độ xem.",
+        "example": "It affects two views."
+      },
+      {
+        "phrase": "Could someone confirm the cause?",
+        "meaningVi": "Ai có thể xác nhận nguyên nhân không?",
+        "example": "Could someone confirm the cause?"
+      }
+    ],
+    "recallPrompts": [
+      "Tôi phát hiện vấn đề ở tầng ba.",
+      "Vấn đề ảnh hưởng hai chế độ xem.",
+      "Ai có thể xác nhận nguyên nhân không?"
+    ],
+    "examples": [
+      "I found an issue on Level Three.",
+      "It affects two views.",
+      "Could someone confirm the cause?"
+    ],
+    "commonError": {
+      "original": "It affect two views.",
+      "correction": "It affects two views."
+    },
+    "transfer": "Report a different issue using location, impact and a request.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What would you ask the group to verify?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-043",
+    "day": 43,
+    "phase": 2,
+    "band": "A2",
+    "category": "daily",
+    "title": "Explain a problem at a café",
+    "titleVi": "Báo vấn đề ở quán",
+    "goal": "I can explain a problem at a café in a short exchange.",
+    "warmup": "What arrived at your table?",
+    "turns": [
+      "What arrived at your table?",
+      "What did you order?",
+      "How would you explain the mix-up politely?",
+      "What would you like us to do?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I think this is the wrong order.",
+        "meaningVi": "Hình như món này không đúng đơn.",
+        "example": "I think this is the wrong order."
+      },
+      {
+        "phrase": "I asked for tea.",
+        "meaningVi": "Tôi gọi trà.",
+        "example": "I asked for tea."
+      },
+      {
+        "phrase": "Could you check, please?",
+        "meaningVi": "Bạn kiểm tra giúp được không?",
+        "example": "Could you check, please?"
+      }
+    ],
+    "recallPrompts": [
+      "Hình như món này không đúng đơn.",
+      "Tôi gọi trà.",
+      "Bạn kiểm tra giúp được không?"
+    ],
+    "examples": [
+      "I think this is the wrong order.",
+      "I asked for tea.",
+      "Could you check, please?"
+    ],
+    "commonError": {
+      "original": "I ordered for tea.",
+      "correction": "I ordered tea."
+    },
+    "transfer": "Explain that a sandwich is missing without blaming anyone.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What would you like us to do?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-044",
+    "day": 44,
+    "phase": 2,
+    "band": "A2",
+    "category": "review",
+    "title": "Summarize a quality finding",
+    "titleVi": "Ôn báo cáo kiểm tra",
+    "goal": "I can summarize a quality finding in a short exchange.",
+    "warmup": "What is missing?",
+    "turns": [
+      "What is missing?",
+      "Where is the mark?",
+      "How widespread is the issue?",
+      "Who can check it next?"
+    ],
+    "phrases": [
+      {
+        "phrase": "One reference is missing.",
+        "meaningVi": "Thiếu một tham chiếu.",
+        "example": "One reference is missing."
+      },
+      {
+        "phrase": "It affects two views.",
+        "meaningVi": "Vấn đề ảnh hưởng hai chế độ xem.",
+        "example": "It affects two views."
+      },
+      {
+        "phrase": "Please check the marked area.",
+        "meaningVi": "Vui lòng kiểm tra khu vực đã đánh dấu.",
+        "example": "Please check the marked area."
+      }
+    ],
+    "recallPrompts": [
+      "Thiếu một tham chiếu.",
+      "Vấn đề ảnh hưởng hai chế độ xem.",
+      "Vui lòng kiểm tra khu vực đã đánh dấu."
+    ],
+    "examples": [
+      "One reference is missing.",
+      "It affects two views.",
+      "Please check the marked area."
+    ],
+    "commonError": {
+      "original": "It affect in two views.",
+      "correction": "It affects two views."
+    },
+    "transfer": "Give a clear finding with one observed fact and one next action.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Who can check it next?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-045",
+    "day": 45,
+    "phase": 2,
+    "band": "A2",
+    "category": "bim",
+    "title": "Report a clash",
+    "titleVi": "Báo va chạm",
+    "goal": "I can report a clash in a short exchange.",
+    "warmup": "What did you find?",
+    "turns": [
+      "What did you find?",
+      "Where is it?",
+      "Which elements overlap?",
+      "What should we confirm before assigning it?"
+    ],
+    "phrases": [
+      {
+        "phrase": "There's a clash in the model.",
+        "meaningVi": "Có một va chạm trong mô hình.",
+        "example": "There's a clash in the model."
+      },
+      {
+        "phrase": "It appears near the shaft.",
+        "meaningVi": "Va chạm xuất hiện gần hộp kỹ thuật.",
+        "example": "It appears near the shaft."
+      },
+      {
+        "phrase": "These two elements overlap.",
+        "meaningVi": "Hai cấu kiện này chồng lên nhau.",
+        "example": "These two elements overlap."
+      }
+    ],
+    "recallPrompts": [
+      "Có một va chạm trong mô hình.",
+      "Va chạm xuất hiện gần hộp kỹ thuật.",
+      "Hai cấu kiện này chồng lên nhau."
+    ],
+    "examples": [
+      "There's a clash in the model.",
+      "It appears near the shaft.",
+      "These two elements overlap."
+    ],
+    "commonError": {
+      "original": "There have a clash.",
+      "correction": "There's a clash in the model."
+    },
+    "transfer": "Report a hypothetical clash near a different landmark.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What should we confirm before assigning it?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-046",
+    "day": 46,
+    "phase": 2,
+    "band": "A2",
+    "category": "daily",
+    "title": "Explain that plans overlap",
+    "titleVi": "Báo lịch bị trùng",
+    "goal": "I can explain that plans overlap in a short exchange.",
+    "warmup": "When is the first appointment?",
+    "turns": [
+      "When is the first appointment?",
+      "Which plans overlap?",
+      "Is four too early?",
+      "What time can both people make?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I have another appointment then.",
+        "meaningVi": "Lúc đó tôi có lịch khác.",
+        "example": "I have another appointment then."
+      },
+      {
+        "phrase": "Those two times overlap.",
+        "meaningVi": "Hai khung giờ đó bị trùng.",
+        "example": "Those two times overlap."
+      },
+      {
+        "phrase": "Can we meet after four?",
+        "meaningVi": "Mình gặp sau bốn giờ được không?",
+        "example": "Can we meet after four?"
+      }
+    ],
+    "recallPrompts": [
+      "Lúc đó tôi có lịch khác.",
+      "Hai khung giờ đó bị trùng.",
+      "Mình gặp sau bốn giờ được không?"
+    ],
+    "examples": [
+      "I have another appointment then.",
+      "Those two times overlap.",
+      "Can we meet after four?"
+    ],
+    "commonError": {
+      "original": "I have another appointment in then.",
+      "correction": "I have another appointment then."
+    },
+    "transfer": "Decline a proposed time and suggest another without explaining private details.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What time can both people make?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-047",
+    "day": 47,
+    "phase": 2,
+    "band": "A2",
+    "category": "office",
+    "title": "Contact the affected team",
+    "titleVi": "Liên hệ nhóm liên quan",
+    "goal": "I can contact the affected team in a short exchange.",
+    "warmup": "Which element needs an owner?",
+    "turns": [
+      "Which element needs an owner?",
+      "Which team could help?",
+      "How would you ask both teams?",
+      "Who will report back?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Which team owns this element?",
+        "meaningVi": "Nhóm nào phụ trách cấu kiện này?",
+        "example": "Which team owns this element?"
+      },
+      {
+        "phrase": "I'll ask the structural team.",
+        "meaningVi": "Tôi sẽ hỏi nhóm kết cấu.",
+        "example": "I'll ask the structural team."
+      },
+      {
+        "phrase": "Could both teams review it?",
+        "meaningVi": "Hai nhóm có thể cùng xem không?",
+        "example": "Could both teams review it?"
+      }
+    ],
+    "recallPrompts": [
+      "Nhóm nào phụ trách cấu kiện này?",
+      "Tôi sẽ hỏi nhóm kết cấu.",
+      "Hai nhóm có thể cùng xem không?"
+    ],
+    "examples": [
+      "Which team owns this element?",
+      "I'll ask the structural team.",
+      "Could both teams review it?"
+    ],
+    "commonError": {
+      "original": "Which team own this element?",
+      "correction": "Which team owns this element?"
+    },
+    "transfer": "Request a joint review without assuming who caused the issue.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Who will report back?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-048",
+    "day": 48,
+    "phase": 2,
+    "band": "A2",
+    "category": "reflex",
+    "title": "Repeat a clash location",
+    "titleVi": "Nhắc lại vị trí va chạm",
+    "goal": "I can repeat a clash location in a short exchange.",
+    "warmup": "Is the clash above or below the ceiling?",
+    "turns": [
+      "Is the clash above or below the ceiling?",
+      "Which grid did you hear?",
+      "What level is it on?",
+      "How would you repeat all three details?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Just above the ceiling.",
+        "meaningVi": "Ngay phía trên trần.",
+        "example": "Just above the ceiling."
+      },
+      {
+        "phrase": "Near grid C, on Level Four.",
+        "meaningVi": "Gần trục C ở tầng bốn.",
+        "example": "Near grid C, on Level Four."
+      },
+      {
+        "phrase": "I'll mark the exact location.",
+        "meaningVi": "Tôi sẽ đánh dấu vị trí chính xác.",
+        "example": "I'll mark the exact location."
+      }
+    ],
+    "recallPrompts": [
+      "Ngay phía trên trần.",
+      "Gần trục C ở tầng bốn.",
+      "Tôi sẽ đánh dấu vị trí chính xác."
+    ],
+    "examples": [
+      "Just above the ceiling.",
+      "Near grid C, on Level Four.",
+      "I'll mark the exact location."
+    ],
+    "commonError": {
+      "original": "It is on near grid C.",
+      "correction": "It's near grid C."
+    },
+    "transfer": "Locate a different issue using a level, grid and landmark.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How would you repeat all three details?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-049",
+    "day": 49,
+    "phase": 2,
+    "band": "A2",
+    "category": "meeting",
+    "title": "Ask for a coordination decision",
+    "titleVi": "Xin quyết định phối hợp",
+    "goal": "I can ask for a coordination decision in a short exchange.",
+    "warmup": "What decision is needed?",
+    "turns": [
+      "What decision is needed?",
+      "Who owns the next action?",
+      "When is a good time to review?",
+      "How would you read back the decision?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Who will take the next action?",
+        "meaningVi": "Ai sẽ thực hiện bước tiếp theo?",
+        "example": "Who will take the next action?"
+      },
+      {
+        "phrase": "Let's confirm the owner first.",
+        "meaningVi": "Xác nhận người phụ trách trước nhé.",
+        "example": "Let's confirm the owner first."
+      },
+      {
+        "phrase": "Can we review it again on Friday?",
+        "meaningVi": "Mình xem lại vào thứ Sáu được không?",
+        "example": "Can we review it again on Friday?"
+      }
+    ],
+    "recallPrompts": [
+      "Ai sẽ thực hiện bước tiếp theo?",
+      "Xác nhận người phụ trách trước nhé.",
+      "Mình xem lại vào thứ Sáu được không?"
+    ],
+    "examples": [
+      "Who will take the next action?",
+      "Let's confirm the owner first.",
+      "Can we review it again on Friday?"
+    ],
+    "commonError": {
+      "original": "Who will takes the next action?",
+      "correction": "Who will take the next action?"
+    },
+    "transfer": "End a coordination meeting with an owner and a follow-up date.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How would you read back the decision?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-050",
+    "day": 50,
+    "phase": 2,
+    "band": "A2",
+    "category": "daily",
+    "title": "Explain how to get around a closure",
+    "titleVi": "Chỉ đường vòng",
+    "goal": "I can explain how to get around a closure in a short exchange.",
+    "warmup": "Which entrance is closed?",
+    "turns": [
+      "Which entrance is closed?",
+      "What door should I use?",
+      "Where are the signs?",
+      "How will I know I've reached the right floor?"
+    ],
+    "phrases": [
+      {
+        "phrase": "The main entrance is closed.",
+        "meaningVi": "Lối vào chính đang đóng.",
+        "example": "The main entrance is closed."
+      },
+      {
+        "phrase": "Use the side door instead.",
+        "meaningVi": "Hãy dùng cửa bên.",
+        "example": "Use the side door instead."
+      },
+      {
+        "phrase": "Follow the signs upstairs.",
+        "meaningVi": "Đi theo biển chỉ dẫn lên tầng trên.",
+        "example": "Follow the signs upstairs."
+      }
+    ],
+    "recallPrompts": [
+      "Lối vào chính đang đóng.",
+      "Hãy dùng cửa bên.",
+      "Đi theo biển chỉ dẫn lên tầng trên."
+    ],
+    "examples": [
+      "The main entrance is closed.",
+      "Use the side door instead.",
+      "Follow the signs upstairs."
+    ],
+    "commonError": {
+      "original": "Follow to the signs.",
+      "correction": "Follow the signs."
+    },
+    "transfer": "Give an alternate route to a room when the lift is unavailable.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How will I know I've reached the right floor?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-051",
+    "day": 51,
+    "phase": 2,
+    "band": "A2",
+    "category": "review",
+    "title": "Walk through a clash report",
+    "titleVi": "Ôn báo cáo va chạm",
+    "goal": "I can walk through a clash report in a short exchange.",
+    "warmup": "What overlaps?",
+    "turns": [
+      "What overlaps?",
+      "How can a teammate find it?",
+      "Which teams need to review?",
+      "Where will you record the next action?"
+    ],
+    "phrases": [
+      {
+        "phrase": "These two elements overlap.",
+        "meaningVi": "Hai cấu kiện này chồng lên nhau.",
+        "example": "These two elements overlap."
+      },
+      {
+        "phrase": "Could both teams review it?",
+        "meaningVi": "Hai nhóm có thể cùng xem không?",
+        "example": "Could both teams review it?"
+      },
+      {
+        "phrase": "Let's confirm the owner first.",
+        "meaningVi": "Xác nhận người phụ trách trước nhé.",
+        "example": "Let's confirm the owner first."
+      }
+    ],
+    "recallPrompts": [
+      "Hai cấu kiện này chồng lên nhau.",
+      "Hai nhóm có thể cùng xem không?",
+      "Xác nhận người phụ trách trước nhé."
+    ],
+    "examples": [
+      "These two elements overlap.",
+      "Could both teams review it?",
+      "Let's confirm the owner first."
+    ],
+    "commonError": {
+      "original": "These two element overlap.",
+      "correction": "These two elements overlap."
+    },
+    "transfer": "Report a clash in four short sentences and ask for ownership.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Where will you record the next action?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-052",
+    "day": 52,
+    "phase": 2,
+    "band": "A2",
+    "category": "bim",
+    "title": "Give a stand-up update",
+    "titleVi": "Báo cáo họp nhanh",
+    "goal": "I can give a stand-up update in a short exchange.",
+    "warmup": "What did you do yesterday?",
+    "turns": [
+      "What did you do yesterday?",
+      "What are you doing today?",
+      "Is anything blocking you?",
+      "Who can help clear it?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Yesterday, I checked two views.",
+        "meaningVi": "Hôm qua tôi kiểm tra hai chế độ xem.",
+        "example": "Yesterday, I checked two views."
+      },
+      {
+        "phrase": "Today, I'm updating the model.",
+        "meaningVi": "Hôm nay tôi đang cập nhật mô hình.",
+        "example": "Today, I'm updating the model."
+      },
+      {
+        "phrase": "I'm waiting for a reply.",
+        "meaningVi": "Tôi đang đợi phản hồi.",
+        "example": "I'm waiting for a reply."
+      }
+    ],
+    "recallPrompts": [
+      "Hôm qua tôi kiểm tra hai chế độ xem.",
+      "Hôm nay tôi đang cập nhật mô hình.",
+      "Tôi đang đợi phản hồi."
+    ],
+    "examples": [
+      "Yesterday, I checked two views.",
+      "Today, I'm updating the model.",
+      "I'm waiting for a reply."
+    ],
+    "commonError": {
+      "original": "I'm waiting a reply.",
+      "correction": "I'm waiting for a reply."
+    },
+    "transfer": "Give a 30-second stand-up with a different task and blocker.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Who can help clear it?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-053",
+    "day": 53,
+    "phase": 2,
+    "band": "A2",
+    "category": "daily",
+    "title": "Tell someone you are running late",
+    "titleVi": "Báo đến muộn",
+    "goal": "I can tell someone you are running late in a short exchange.",
+    "warmup": "How late will you be?",
+    "turns": [
+      "How late will you be?",
+      "What caused the delay?",
+      "Where should I wait?",
+      "When will you send an update?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'm running ten minutes late.",
+        "meaningVi": "Tôi sẽ muộn mười phút.",
+        "example": "I'm running ten minutes late."
+      },
+      {
+        "phrase": "Traffic is slow.",
+        "meaningVi": "Giao thông đang chậm.",
+        "example": "Traffic is slow."
+      },
+      {
+        "phrase": "I'll text you when I arrive.",
+        "meaningVi": "Tôi sẽ nhắn khi tới.",
+        "example": "I'll text you when I arrive."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi sẽ muộn mười phút.",
+      "Giao thông đang chậm.",
+      "Tôi sẽ nhắn khi tới."
+    ],
+    "examples": [
+      "I'm running ten minutes late.",
+      "Traffic is slow.",
+      "I'll text you when I arrive."
+    ],
+    "commonError": {
+      "original": "I'm late ten minutes running.",
+      "correction": "I'm running ten minutes late."
+    },
+    "transfer": "Tell a friend you're delayed and offer a new meeting point.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘When will you send an update?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-054",
+    "day": 54,
+    "phase": 2,
+    "band": "A2",
+    "category": "office",
+    "title": "Explain a blocker",
+    "titleVi": "Nêu vướng mắc",
+    "goal": "I can explain a blocker in a short exchange.",
+    "warmup": "What is blocking you?",
+    "turns": [
+      "What is blocking you?",
+      "What can you do in the meantime?",
+      "What do you need to continue?",
+      "Who might have it?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'm blocked by a missing file.",
+        "meaningVi": "Tôi đang vướng vì thiếu tệp.",
+        "example": "I'm blocked by a missing file."
+      },
+      {
+        "phrase": "I can work on another task.",
+        "meaningVi": "Tôi có thể làm việc khác.",
+        "example": "I can work on another task."
+      },
+      {
+        "phrase": "I need the updated sheet to continue.",
+        "meaningVi": "Tôi cần tờ bản vẽ cập nhật để làm tiếp.",
+        "example": "I need the updated sheet to continue."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi đang vướng vì thiếu tệp.",
+      "Tôi có thể làm việc khác.",
+      "Tôi cần tờ bản vẽ cập nhật để làm tiếp."
+    ],
+    "examples": [
+      "I'm blocked by a missing file.",
+      "I can work on another task.",
+      "I need the updated sheet to continue."
+    ],
+    "commonError": {
+      "original": "I need for the updated sheet.",
+      "correction": "I need the updated sheet."
+    },
+    "transfer": "Ask for a missing input while giving an alternative plan.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Who might have it?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-055",
+    "day": 55,
+    "phase": 2,
+    "band": "A2",
+    "category": "reflex",
+    "title": "Check a deadline",
+    "titleVi": "Nghe và kiểm tra hạn",
+    "goal": "I can check a deadline in a short exchange.",
+    "warmup": "Which day did you hear?",
+    "turns": [
+      "Which day did you hear?",
+      "Is it due before or after noon?",
+      "What will you confirm today?",
+      "Can you repeat the deadline clearly?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Is that due on Thursday?",
+        "meaningVi": "Hạn là thứ Năm phải không?",
+        "example": "Is that due on Thursday?"
+      },
+      {
+        "phrase": "Do you need it before noon?",
+        "meaningVi": "Bạn cần trước trưa à?",
+        "example": "Do you need it before noon?"
+      },
+      {
+        "phrase": "I'll confirm by the end of today.",
+        "meaningVi": "Tôi sẽ xác nhận trước cuối hôm nay.",
+        "example": "I'll confirm by the end of today."
+      }
+    ],
+    "recallPrompts": [
+      "Hạn là thứ Năm phải không?",
+      "Bạn cần trước trưa à?",
+      "Tôi sẽ xác nhận trước cuối hôm nay."
+    ],
+    "examples": [
+      "Is that due on Thursday?",
+      "Do you need it before noon?",
+      "I'll confirm by the end of today."
+    ],
+    "commonError": {
+      "original": "Is that due in Thursday?",
+      "correction": "Is that due on Thursday?"
+    },
+    "transfer": "Confirm whether a review or the final file is due first.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Can you repeat the deadline clearly?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-056",
+    "day": 56,
+    "phase": 2,
+    "band": "A2",
+    "category": "meeting",
+    "title": "Make a polite request",
+    "titleVi": "Nhờ một cách lịch sự",
+    "goal": "I can make a polite request in a short exchange.",
+    "warmup": "What review are you asking for?",
+    "turns": [
+      "What review are you asking for?",
+      "How much time might it take?",
+      "When do you need the feedback?",
+      "Why would it help?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Could you review this by Friday?",
+        "meaningVi": "Bạn xem giúp trước hết thứ Sáu được không?",
+        "example": "Could you review this by Friday?"
+      },
+      {
+        "phrase": "Would you have time this afternoon?",
+        "meaningVi": "Chiều nay bạn có thời gian không?",
+        "example": "Would you have time this afternoon?"
+      },
+      {
+        "phrase": "That would help me finish the draft.",
+        "meaningVi": "Việc đó sẽ giúp tôi hoàn tất bản nháp.",
+        "example": "That would help me finish the draft."
+      }
+    ],
+    "recallPrompts": [
+      "Bạn xem giúp trước hết thứ Sáu được không?",
+      "Chiều nay bạn có thời gian không?",
+      "Việc đó sẽ giúp tôi hoàn tất bản nháp."
+    ],
+    "examples": [
+      "Could you review this by Friday?",
+      "Would you have time this afternoon?",
+      "That would help me finish the draft."
+    ],
+    "commonError": {
+      "original": "Could you to review this?",
+      "correction": "Could you review this?"
+    },
+    "transfer": "Write and say a request that offers two convenient times.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Why would it help?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-057",
+    "day": 57,
+    "phase": 2,
+    "band": "A2",
+    "category": "daily",
+    "title": "Ask for a small favor",
+    "titleVi": "Nhờ giúp việc nhỏ",
+    "goal": "I can ask for a small favor in a short exchange.",
+    "warmup": "What favor do you need?",
+    "turns": [
+      "What favor do you need?",
+      "How long will it take?",
+      "What if I am in a hurry?",
+      "How will you thank me?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Could you hold this for a moment?",
+        "meaningVi": "Bạn giữ giúp tôi cái này một lát được không?",
+        "example": "Could you hold this for a moment?"
+      },
+      {
+        "phrase": "Would you mind waiting here?",
+        "meaningVi": "Bạn chờ ở đây được không?",
+        "example": "Would you mind waiting here?"
+      },
+      {
+        "phrase": "Thanks for your help.",
+        "meaningVi": "Cảm ơn bạn đã giúp.",
+        "example": "Thanks for your help."
+      }
+    ],
+    "recallPrompts": [
+      "Bạn giữ giúp tôi cái này một lát được không?",
+      "Bạn chờ ở đây được không?",
+      "Cảm ơn bạn đã giúp."
+    ],
+    "examples": [
+      "Could you hold this for a moment?",
+      "Would you mind waiting here?",
+      "Thanks for your help."
+    ],
+    "commonError": {
+      "original": "Would you mind to wait?",
+      "correction": "Would you mind waiting?"
+    },
+    "transfer": "Ask for help carrying something, then thank the person.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How will you thank me?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-058",
+    "day": 58,
+    "phase": 2,
+    "band": "A2",
+    "category": "review",
+    "title": "Follow up on a deadline",
+    "titleVi": "Ôn trao đổi về hạn",
+    "goal": "I can follow up on a deadline in a short exchange.",
+    "warmup": "What is the pending reply?",
+    "turns": [
+      "What is the pending reply?",
+      "What deadline is at risk?",
+      "What can you do while waiting?",
+      "When will you provide an update?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'm waiting for a reply.",
+        "meaningVi": "Tôi đang đợi phản hồi.",
+        "example": "I'm waiting for a reply."
+      },
+      {
+        "phrase": "Do you need it before noon?",
+        "meaningVi": "Bạn cần trước trưa à?",
+        "example": "Do you need it before noon?"
+      },
+      {
+        "phrase": "I can work on another task.",
+        "meaningVi": "Tôi có thể làm việc khác.",
+        "example": "I can work on another task."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi đang đợi phản hồi.",
+      "Bạn cần trước trưa à?",
+      "Tôi có thể làm việc khác."
+    ],
+    "examples": [
+      "I'm waiting for a reply.",
+      "Do you need it before noon?",
+      "I can work on another task."
+    ],
+    "commonError": {
+      "original": "Until noon you need it?",
+      "correction": "Do you need it before noon?"
+    },
+    "transfer": "Turn a vague status into two actions and one deadline.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘When will you provide an update?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-059",
+    "day": 59,
+    "phase": 2,
+    "band": "A2",
+    "category": "review",
+    "title": "Review a workplace exchange",
+    "titleVi": "Ôn trao đổi công việc",
+    "goal": "I can review a workplace exchange in a short exchange.",
+    "warmup": "What input is still missing?",
+    "turns": [
+      "What input is still missing?",
+      "Who should you contact?",
+      "What can you ask politely?",
+      "How will you confirm the answer?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'll ask the structural team.",
+        "meaningVi": "Tôi sẽ hỏi nhóm kết cấu.",
+        "example": "I'll ask the structural team."
+      },
+      {
+        "phrase": "The height isn't shown.",
+        "meaningVi": "Chưa thể hiện chiều cao.",
+        "example": "The height isn't shown."
+      },
+      {
+        "phrase": "Could you review this by Friday?",
+        "meaningVi": "Bạn xem giúp trước hết thứ Sáu được không?",
+        "example": "Could you review this by Friday?"
+      }
+    ],
+    "recallPrompts": [
+      "Tôi sẽ hỏi nhóm kết cấu.",
+      "Chưa thể hiện chiều cao.",
+      "Bạn xem giúp trước hết thứ Sáu được không?"
+    ],
+    "examples": [
+      "I'll ask the structural team.",
+      "The height isn't shown.",
+      "Could you review this by Friday?"
+    ],
+    "commonError": {
+      "original": "The height doesn't shown.",
+      "correction": "The height isn't shown."
+    },
+    "transfer": "Summarize this exchange as a short written follow-up.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How will you confirm the answer?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-060",
+    "day": 60,
+    "phase": 2,
+    "band": "A2",
+    "category": "checkpoint",
+    "title": "Day 60 workplace checkpoint",
+    "titleVi": "Kiểm tra công việc ngày 60",
+    "goal": "I can day 60 workplace checkpoint in a short exchange.",
+    "warmup": "Can you report a clash location and its observed impact?",
+    "turns": [
+      "Can you report a clash location and its observed impact?",
+      "Can you confirm file version and deadline?",
+      "Can you give a stand-up update with a blocker?",
+      "Can you clarify and confirm the owner?"
+    ],
+    "phrases": [
+      {
+        "phrase": "It appears near the shaft.",
+        "meaningVi": "Va chạm xuất hiện gần hộp kỹ thuật.",
+        "example": "It appears near the shaft."
+      },
+      {
+        "phrase": "I need the updated sheet to continue.",
+        "meaningVi": "Tôi cần tờ bản vẽ cập nhật để làm tiếp.",
+        "example": "I need the updated sheet to continue."
+      },
+      {
+        "phrase": "Who will take the next action?",
+        "meaningVi": "Ai sẽ thực hiện bước tiếp theo?",
+        "example": "Who will take the next action?"
+      }
+    ],
+    "recallPrompts": [
+      "Va chạm xuất hiện gần hộp kỹ thuật.",
+      "Tôi cần tờ bản vẽ cập nhật để làm tiếp.",
+      "Ai sẽ thực hiện bước tiếp theo?"
+    ],
+    "examples": [
+      "It appears near the shaft.",
+      "I need the updated sheet to continue.",
+      "Who will take the next action?"
+    ],
+    "commonError": {
+      "original": "Who take the next action?",
+      "correction": "Who will take the next action?"
+    },
+    "transfer": "Repeat with a new hypothetical site, file issue and deadline.",
+    "checkpoint": true,
+    "selfCheck": "I can respond to “‘Can you clarify and confirm the owner?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-061",
+    "day": 61,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "bim",
+    "title": "Explain cause and effect",
+    "titleVi": "Giải thích nguyên nhân và hệ quả",
+    "goal": "I can explain cause and effect in a short exchange.",
+    "warmup": "What did you observe?",
+    "turns": [
+      "What did you observe?",
+      "What might explain it?",
+      "What else does it affect?",
+      "How would you confirm the cause?"
+    ],
+    "phrases": [
+      {
+        "phrase": "The view is empty because the filter is on.",
+        "meaningVi": "Chế độ xem trống vì bộ lọc đang bật.",
+        "example": "The view is empty because the filter is on."
+      },
+      {
+        "phrase": "This affects the export.",
+        "meaningVi": "Việc này ảnh hưởng bản xuất.",
+        "example": "This affects the export."
+      },
+      {
+        "phrase": "I'll verify the cause first.",
+        "meaningVi": "Tôi sẽ xác minh nguyên nhân trước.",
+        "example": "I'll verify the cause first."
+      }
+    ],
+    "recallPrompts": [
+      "Chế độ xem trống vì bộ lọc đang bật.",
+      "Việc này ảnh hưởng bản xuất.",
+      "Tôi sẽ xác minh nguyên nhân trước."
+    ],
+    "examples": [
+      "The view is empty because the filter is on.",
+      "This affects the export.",
+      "I'll verify the cause first."
+    ],
+    "commonError": {
+      "original": "Because the filter is on, so the view is empty.",
+      "correction": "The view is empty because the filter is on."
+    },
+    "transfer": "Explain a different problem using one observation and one possible cause.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How would you confirm the cause?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-062",
+    "day": 62,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "daily",
+    "title": "Explain a missed train",
+    "titleVi": "Giải thích lỡ chuyến tàu",
+    "goal": "I can explain a missed train in a short exchange.",
+    "warmup": "Which train did you miss?",
+    "turns": [
+      "Which train did you miss?",
+      "Why did you miss it?",
+      "What did you do next?",
+      "When did you arrive?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I missed the train because I left late.",
+        "meaningVi": "Tôi lỡ tàu vì đi muộn.",
+        "example": "I missed the train because I left late."
+      },
+      {
+        "phrase": "So I took the next one.",
+        "meaningVi": "Vì thế tôi đi chuyến kế tiếp.",
+        "example": "So I took the next one."
+      },
+      {
+        "phrase": "I arrived half an hour later.",
+        "meaningVi": "Tôi đến trễ hơn nửa tiếng.",
+        "example": "I arrived half an hour later."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi lỡ tàu vì đi muộn.",
+      "Vì thế tôi đi chuyến kế tiếp.",
+      "Tôi đến trễ hơn nửa tiếng."
+    ],
+    "examples": [
+      "I missed the train because I left late.",
+      "So I took the next one.",
+      "I arrived half an hour later."
+    ],
+    "commonError": {
+      "original": "I missed train because I late.",
+      "correction": "I missed the train because I left late."
+    },
+    "transfer": "Explain what happened when you took the wrong bus.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘When did you arrive?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-063",
+    "day": 63,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "office",
+    "title": "Sequence a review",
+    "titleVi": "Nêu trình tự rà soát",
+    "goal": "I can sequence a review in a short exchange.",
+    "warmup": "Which file do you open?",
+    "turns": [
+      "Which file do you open?",
+      "What do you compare after that?",
+      "What do you record?",
+      "Can you repeat the three steps without the examples?"
+    ],
+    "phrases": [
+      {
+        "phrase": "First, open the latest file.",
+        "meaningVi": "Đầu tiên mở tệp mới nhất.",
+        "example": "First, open the latest file."
+      },
+      {
+        "phrase": "Then compare the two views.",
+        "meaningVi": "Sau đó đối chiếu hai chế độ xem.",
+        "example": "Then compare the two views."
+      },
+      {
+        "phrase": "Finally, note any differences.",
+        "meaningVi": "Cuối cùng ghi lại các điểm khác nhau.",
+        "example": "Finally, note any differences."
+      }
+    ],
+    "recallPrompts": [
+      "Đầu tiên mở tệp mới nhất.",
+      "Sau đó đối chiếu hai chế độ xem.",
+      "Cuối cùng ghi lại các điểm khác nhau."
+    ],
+    "examples": [
+      "First, open the latest file.",
+      "Then compare the two views.",
+      "Finally, note any differences."
+    ],
+    "commonError": {
+      "original": "Then to compare the views.",
+      "correction": "Then compare the two views."
+    },
+    "transfer": "Explain a three-step check for an incoming drawing.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Can you repeat the three steps without the examples?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-064",
+    "day": 64,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "reflex",
+    "title": "Hear and repeat a sequence",
+    "titleVi": "Nghe và nhắc lại trình tự",
+    "goal": "I can hear and repeat a sequence in a short exchange.",
+    "warmup": "What comes before exporting?",
+    "turns": [
+      "What comes before exporting?",
+      "When do you close the file?",
+      "What is the first action?",
+      "Can you repeat the sequence from memory?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Before you export, check the units.",
+        "meaningVi": "Trước khi xuất, kiểm tra đơn vị.",
+        "example": "Before you export, check the units."
+      },
+      {
+        "phrase": "After you save, close the file.",
+        "meaningVi": "Sau khi lưu, đóng tệp.",
+        "example": "After you save, close the file."
+      },
+      {
+        "phrase": "So the check comes first.",
+        "meaningVi": "Vậy kiểm tra là bước đầu.",
+        "example": "So the check comes first."
+      }
+    ],
+    "recallPrompts": [
+      "Trước khi xuất, kiểm tra đơn vị.",
+      "Sau khi lưu, đóng tệp.",
+      "Vậy kiểm tra là bước đầu."
+    ],
+    "examples": [
+      "Before you export, check the units.",
+      "After you save, close the file.",
+      "So the check comes first."
+    ],
+    "commonError": {
+      "original": "Before to export, check the units.",
+      "correction": "Before you export, check the units."
+    },
+    "transfer": "Give a partner a two-step instruction and ask them to read it back.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Can you repeat the sequence from memory?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-065",
+    "day": 65,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "meeting",
+    "title": "Explain a technical symptom",
+    "titleVi": "Giải thích dấu hiệu kỹ thuật",
+    "goal": "I can explain a technical symptom in a short exchange.",
+    "warmup": "Does the sheet open?",
+    "turns": [
+      "Does the sheet open?",
+      "What is blank?",
+      "Does it happen in other files?",
+      "What could you show the support team?"
+    ],
+    "phrases": [
+      {
+        "phrase": "The sheet opens, but the view is blank.",
+        "meaningVi": "Tờ bản vẽ mở được nhưng chế độ xem trống.",
+        "example": "The sheet opens, but the view is blank."
+      },
+      {
+        "phrase": "It happens only in this file.",
+        "meaningVi": "Chỉ tệp này gặp tình trạng đó.",
+        "example": "It happens only in this file."
+      },
+      {
+        "phrase": "I can reproduce it in two steps.",
+        "meaningVi": "Tôi có thể lặp lại hiện tượng sau hai bước.",
+        "example": "I can reproduce it in two steps."
+      }
+    ],
+    "recallPrompts": [
+      "Tờ bản vẽ mở được nhưng chế độ xem trống.",
+      "Chỉ tệp này gặp tình trạng đó.",
+      "Tôi có thể lặp lại hiện tượng sau hai bước."
+    ],
+    "examples": [
+      "The sheet opens, but the view is blank.",
+      "It happens only in this file.",
+      "I can reproduce it in two steps."
+    ],
+    "commonError": {
+      "original": "The view doesn't appears.",
+      "correction": "The view doesn't appear."
+    },
+    "transfer": "Describe a slow export using symptom, scope and frequency.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What could you show the support team?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-066",
+    "day": 66,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "daily",
+    "title": "Explain a home repair issue",
+    "titleVi": "Giải thích vấn đề sửa chữa",
+    "goal": "I can explain a home repair issue in a short exchange.",
+    "warmup": "What is leaking?",
+    "turns": [
+      "What is leaking?",
+      "When does it happen?",
+      "When did it start?",
+      "When would you like a visit?"
+    ],
+    "phrases": [
+      {
+        "phrase": "The tap leaks when I turn it on.",
+        "meaningVi": "Vòi bị rò khi tôi mở.",
+        "example": "The tap leaks when I turn it on."
+      },
+      {
+        "phrase": "It started yesterday.",
+        "meaningVi": "Hôm qua bắt đầu xảy ra.",
+        "example": "It started yesterday."
+      },
+      {
+        "phrase": "Could you check it this week?",
+        "meaningVi": "Tuần này bạn đến kiểm tra được không?",
+        "example": "Could you check it this week?"
+      }
+    ],
+    "recallPrompts": [
+      "Vòi bị rò khi tôi mở.",
+      "Hôm qua bắt đầu xảy ra.",
+      "Tuần này bạn đến kiểm tra được không?"
+    ],
+    "examples": [
+      "The tap leaks when I turn it on.",
+      "It started yesterday.",
+      "Could you check it this week?"
+    ],
+    "commonError": {
+      "original": "It started since yesterday.",
+      "correction": "It started yesterday."
+    },
+    "transfer": "Describe a door that sticks and ask for a time to check it.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘When would you like a visit?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-067",
+    "day": 67,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "review",
+    "title": "Tell a clear incident story",
+    "titleVi": "Ôn trình bày sự cố",
+    "goal": "I can tell a clear incident story in a short exchange.",
+    "warmup": "What did you notice?",
+    "turns": [
+      "What did you notice?",
+      "Which file is affected?",
+      "What did you try first and next?",
+      "What is still unknown?"
+    ],
+    "phrases": [
+      {
+        "phrase": "This affects the export.",
+        "meaningVi": "Việc này ảnh hưởng bản xuất.",
+        "example": "This affects the export."
+      },
+      {
+        "phrase": "Finally, note any differences.",
+        "meaningVi": "Cuối cùng ghi lại các điểm khác nhau.",
+        "example": "Finally, note any differences."
+      },
+      {
+        "phrase": "It happens only in this file.",
+        "meaningVi": "Chỉ tệp này gặp tình trạng đó.",
+        "example": "It happens only in this file."
+      }
+    ],
+    "recallPrompts": [
+      "Việc này ảnh hưởng bản xuất.",
+      "Cuối cùng ghi lại các điểm khác nhau.",
+      "Chỉ tệp này gặp tình trạng đó."
+    ],
+    "examples": [
+      "This affects the export.",
+      "Finally, note any differences.",
+      "It happens only in this file."
+    ],
+    "commonError": {
+      "original": "It only happen in this file.",
+      "correction": "It happens only in this file."
+    },
+    "transfer": "Give three facts about an issue and one next step without assuming a cause.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What is still unknown?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-068",
+    "day": 68,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "bim",
+    "title": "Suggest two options",
+    "titleVi": "Đề xuất hai phương án",
+    "goal": "I can suggest two options in a short exchange.",
+    "warmup": "What is one possible option?",
+    "turns": [
+      "What is one possible option?",
+      "What else could the team consider?",
+      "Who should review both?",
+      "What information do we need first?"
+    ],
+    "phrases": [
+      {
+        "phrase": "One option is to move it.",
+        "meaningVi": "Một phương án là dời vị trí.",
+        "example": "One option is to move it."
+      },
+      {
+        "phrase": "We could also change the route.",
+        "meaningVi": "Mình cũng có thể đổi hướng tuyến.",
+        "example": "We could also change the route."
+      },
+      {
+        "phrase": "Let's check both with the lead.",
+        "meaningVi": "Mình cùng rà lại cả hai với người phụ trách.",
+        "example": "Let's check both with the lead."
+      }
+    ],
+    "recallPrompts": [
+      "Một phương án là dời vị trí.",
+      "Mình cũng có thể đổi hướng tuyến.",
+      "Mình cùng rà lại cả hai với người phụ trách."
+    ],
+    "examples": [
+      "One option is to move it.",
+      "We could also change the route.",
+      "Let's check both with the lead."
+    ],
+    "commonError": {
+      "original": "We can also to change the route.",
+      "correction": "We could also change the route."
+    },
+    "transfer": "Suggest two ways to organize a review without choosing for the lead.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What information do we need first?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-069",
+    "day": 69,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "daily",
+    "title": "Compare travel options",
+    "titleVi": "So sánh cách di chuyển",
+    "goal": "I can compare travel options in a short exchange.",
+    "warmup": "Which option costs less?",
+    "turns": [
+      "Which option costs less?",
+      "Which is faster?",
+      "Which would you choose if time matters?",
+      "What if we have a lot of luggage?"
+    ],
+    "phrases": [
+      {
+        "phrase": "The bus is cheaper.",
+        "meaningVi": "Xe buýt rẻ hơn.",
+        "example": "The bus is cheaper."
+      },
+      {
+        "phrase": "The train is faster.",
+        "meaningVi": "Tàu nhanh hơn.",
+        "example": "The train is faster."
+      },
+      {
+        "phrase": "I'd take the train if we're late.",
+        "meaningVi": "Nếu muộn thì tôi chọn đi tàu.",
+        "example": "I'd take the train if we're late."
+      }
+    ],
+    "recallPrompts": [
+      "Xe buýt rẻ hơn.",
+      "Tàu nhanh hơn.",
+      "Nếu muộn thì tôi chọn đi tàu."
+    ],
+    "examples": [
+      "The bus is cheaper.",
+      "The train is faster.",
+      "I'd take the train if we're late."
+    ],
+    "commonError": {
+      "original": "The train is more faster.",
+      "correction": "The train is faster."
+    },
+    "transfer": "Compare walking and taking a taxi for a short trip.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What if we have a lot of luggage?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-070",
+    "day": 70,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "office",
+    "title": "Agree with a condition",
+    "titleVi": "Đồng ý có điều kiện",
+    "goal": "I can agree with a condition in a short exchange.",
+    "warmup": "Does the plan work for you?",
+    "turns": [
+      "Does the plan work for you?",
+      "What condition matters?",
+      "When can we check it?",
+      "What if the file isn't ready?"
+    ],
+    "phrases": [
+      {
+        "phrase": "That works for me.",
+        "meaningVi": "Như vậy tiện cho tôi.",
+        "example": "That works for me."
+      },
+      {
+        "phrase": "As long as the file is ready.",
+        "meaningVi": "Miễn là tệp sẵn sàng.",
+        "example": "As long as the file is ready."
+      },
+      {
+        "phrase": "Can we confirm it tomorrow?",
+        "meaningVi": "Mình xác nhận lại vào mai được không?",
+        "example": "Can we confirm it tomorrow?"
+      }
+    ],
+    "recallPrompts": [
+      "Như vậy tiện cho tôi.",
+      "Miễn là tệp sẵn sàng.",
+      "Mình xác nhận lại vào mai được không?"
+    ],
+    "examples": [
+      "That works for me.",
+      "As long as the file is ready.",
+      "Can we confirm it tomorrow?"
+    ],
+    "commonError": {
+      "original": "As long the file is ready.",
+      "correction": "As long as the file is ready."
+    },
+    "transfer": "Accept a review time with one clear condition.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What if the file isn't ready?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-071",
+    "day": 71,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "reflex",
+    "title": "Check you heard the recommendation",
+    "titleVi": "Xác nhận đề xuất vừa nghe",
+    "goal": "I can check you heard the recommendation in a short exchange.",
+    "warmup": "Which option did I suggest?",
+    "turns": [
+      "Which option did I suggest?",
+      "What concern did you hear?",
+      "Can you say it back in your own words?",
+      "What detail should you ask me to clarify?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Did you suggest option A?",
+        "meaningVi": "Bạn đề xuất phương án A à?",
+        "example": "Did you suggest option A?"
+      },
+      {
+        "phrase": "So your concern is the schedule?",
+        "meaningVi": "Vậy bạn lo về tiến độ phải không?",
+        "example": "So your concern is the schedule?"
+      },
+      {
+        "phrase": "Let me check I understood.",
+        "meaningVi": "Để tôi xem mình hiểu đúng chưa.",
+        "example": "Let me check I understood."
+      }
+    ],
+    "recallPrompts": [
+      "Bạn đề xuất phương án A à?",
+      "Vậy bạn lo về tiến độ phải không?",
+      "Để tôi xem mình hiểu đúng chưa."
+    ],
+    "examples": [
+      "Did you suggest option A?",
+      "So your concern is the schedule?",
+      "Let me check I understood."
+    ],
+    "commonError": {
+      "original": "You suggest the option A?",
+      "correction": "Did you suggest option A?"
+    },
+    "transfer": "Summarize a teammate's preference and the reason they gave.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What detail should you ask me to clarify?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-072",
+    "day": 72,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "meeting",
+    "title": "Disagree politely",
+    "titleVi": "Nêu ý kiến khác lịch sự",
+    "goal": "I can disagree politely in a short exchange.",
+    "warmup": "How would you acknowledge my suggestion?",
+    "turns": [
+      "How would you acknowledge my suggestion?",
+      "What concern do you have?",
+      "How can you raise it without blaming anyone?",
+      "What alternative can the group consider?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I see your point.",
+        "meaningVi": "Tôi hiểu ý bạn.",
+        "example": "I see your point."
+      },
+      {
+        "phrase": "I'm concerned about the timing.",
+        "meaningVi": "Tôi lo về thời điểm thực hiện.",
+        "example": "I'm concerned about the timing."
+      },
+      {
+        "phrase": "Could we consider another approach?",
+        "meaningVi": "Mình cân nhắc cách khác được không?",
+        "example": "Could we consider another approach?"
+      }
+    ],
+    "recallPrompts": [
+      "Tôi hiểu ý bạn.",
+      "Tôi lo về thời điểm thực hiện.",
+      "Mình cân nhắc cách khác được không?"
+    ],
+    "examples": [
+      "I see your point.",
+      "I'm concerned about the timing.",
+      "Could we consider another approach?"
+    ],
+    "commonError": {
+      "original": "I am not agree with that.",
+      "correction": "I don't agree with that."
+    },
+    "transfer": "State one concern politely and ask the group for another option.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What alternative can the group consider?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-073",
+    "day": 73,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "daily",
+    "title": "Choose a place together",
+    "titleVi": "Cùng chọn địa điểm",
+    "goal": "I can choose a place together in a short exchange.",
+    "warmup": "Which place is quieter?",
+    "turns": [
+      "Which place is quieter?",
+      "Which is easier to reach?",
+      "What is your preference today?",
+      "How can we decide together?"
+    ],
+    "phrases": [
+      {
+        "phrase": "This place is quieter.",
+        "meaningVi": "Chỗ này yên tĩnh hơn.",
+        "example": "This place is quieter."
+      },
+      {
+        "phrase": "The other one is closer.",
+        "meaningVi": "Chỗ kia gần hơn.",
+        "example": "The other one is closer."
+      },
+      {
+        "phrase": "Which matters more to you?",
+        "meaningVi": "Điều nào quan trọng hơn với bạn?",
+        "example": "Which matters more to you?"
+      }
+    ],
+    "recallPrompts": [
+      "Chỗ này yên tĩnh hơn.",
+      "Chỗ kia gần hơn.",
+      "Điều nào quan trọng hơn với bạn?"
+    ],
+    "examples": [
+      "This place is quieter.",
+      "The other one is closer.",
+      "Which matters more to you?"
+    ],
+    "commonError": {
+      "original": "The other one is more close.",
+      "correction": "The other one is closer."
+    },
+    "transfer": "Suggest where to meet if one person needs a quiet table.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How can we decide together?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-074",
+    "day": 74,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "review",
+    "title": "Explain trade-offs",
+    "titleVi": "Ôn giải thích đánh đổi",
+    "goal": "I can explain trade-offs in a short exchange.",
+    "warmup": "What are the two options?",
+    "turns": [
+      "What are the two options?",
+      "Which takes longer?",
+      "What concern would you raise?",
+      "What decision is still needed?"
+    ],
+    "phrases": [
+      {
+        "phrase": "One option is to move it.",
+        "meaningVi": "Một phương án là dời vị trí.",
+        "example": "One option is to move it."
+      },
+      {
+        "phrase": "I'm concerned about the timing.",
+        "meaningVi": "Tôi lo về thời điểm thực hiện.",
+        "example": "I'm concerned about the timing."
+      },
+      {
+        "phrase": "Which matters more to you?",
+        "meaningVi": "Điều nào quan trọng hơn với bạn?",
+        "example": "Which matters more to you?"
+      }
+    ],
+    "recallPrompts": [
+      "Một phương án là dời vị trí.",
+      "Tôi lo về thời điểm thực hiện.",
+      "Điều nào quan trọng hơn với bạn?"
+    ],
+    "examples": [
+      "One option is to move it.",
+      "I'm concerned about the timing.",
+      "Which matters more to you?"
+    ],
+    "commonError": {
+      "original": "What's option is faster?",
+      "correction": "Which option is faster?"
+    },
+    "transfer": "Make a brief comparison covering time and effort without assuming the final choice.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What decision is still needed?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-075",
+    "day": 75,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "bim",
+    "title": "Update a BIM lead",
+    "titleVi": "Cập nhật cho người phụ trách BIM",
+    "goal": "I can update a BIM lead in a short exchange.",
+    "warmup": "What is ready?",
+    "turns": [
+      "What is ready?",
+      "What is still open?",
+      "Where are the notes?",
+      "What decision do you need from the lead?"
+    ],
+    "phrases": [
+      {
+        "phrase": "The model is ready for review.",
+        "meaningVi": "Mô hình đã sẵn sàng để rà soát.",
+        "example": "The model is ready for review."
+      },
+      {
+        "phrase": "Two items still need confirmation.",
+        "meaningVi": "Hai mục còn cần xác nhận.",
+        "example": "Two items still need confirmation."
+      },
+      {
+        "phrase": "I flagged them in the notes.",
+        "meaningVi": "Tôi đã đánh dấu trong ghi chú.",
+        "example": "I flagged them in the notes."
+      }
+    ],
+    "recallPrompts": [
+      "Mô hình đã sẵn sàng để rà soát.",
+      "Hai mục còn cần xác nhận.",
+      "Tôi đã đánh dấu trong ghi chú."
+    ],
+    "examples": [
+      "The model is ready for review.",
+      "Two items still need confirmation.",
+      "I flagged them in the notes."
+    ],
+    "commonError": {
+      "original": "Two items needs confirmation.",
+      "correction": "Two items still need confirmation."
+    },
+    "transfer": "Give a short update with something ready, an exception and a request.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What decision do you need from the lead?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-076",
+    "day": 76,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "daily",
+    "title": "Share instructions before leaving",
+    "titleVi": "Dặn dò trước khi đi",
+    "goal": "I can share instructions before leaving in a short exchange.",
+    "warmup": "Where is the spare key?",
+    "turns": [
+      "Where is the spare key?",
+      "What must happen before leaving?",
+      "How can I reach you?",
+      "What should I do if I can't find the box?"
+    ],
+    "phrases": [
+      {
+        "phrase": "The spare key is in the box.",
+        "meaningVi": "Chìa dự phòng ở trong hộp.",
+        "example": "The spare key is in the box."
+      },
+      {
+        "phrase": "Please lock the door when you leave.",
+        "meaningVi": "Vui lòng khóa cửa khi ra về.",
+        "example": "Please lock the door when you leave."
+      },
+      {
+        "phrase": "Text me if you need anything.",
+        "meaningVi": "Nhắn tôi nếu bạn cần gì.",
+        "example": "Text me if you need anything."
+      }
+    ],
+    "recallPrompts": [
+      "Chìa dự phòng ở trong hộp.",
+      "Vui lòng khóa cửa khi ra về.",
+      "Nhắn tôi nếu bạn cần gì."
+    ],
+    "examples": [
+      "The spare key is in the box.",
+      "Please lock the door when you leave.",
+      "Text me if you need anything."
+    ],
+    "commonError": {
+      "original": "Please lock door when leave.",
+      "correction": "Please lock the door when you leave."
+    },
+    "transfer": "Give instructions to someone looking after a pet for a day.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What should I do if I can't find the box?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-077",
+    "day": 77,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "office",
+    "title": "Prepare a handover",
+    "titleVi": "Chuẩn bị bàn giao",
+    "goal": "I can prepare a handover in a short exchange.",
+    "warmup": "What are you handing over?",
+    "turns": [
+      "What are you handing over?",
+      "What does the readme explain?",
+      "Which issues are still open?",
+      "How can the receiver ask a question?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Here's the latest model and the issue list.",
+        "meaningVi": "Đây là mô hình mới nhất và danh sách vấn đề.",
+        "example": "Here's the latest model and the issue list."
+      },
+      {
+        "phrase": "I've included a short readme.",
+        "meaningVi": "Tôi đã kèm một hướng dẫn ngắn.",
+        "example": "I've included a short readme."
+      },
+      {
+        "phrase": "Let me know if anything is missing.",
+        "meaningVi": "Báo tôi nếu còn thiếu gì nhé.",
+        "example": "Let me know if anything is missing."
+      }
+    ],
+    "recallPrompts": [
+      "Đây là mô hình mới nhất và danh sách vấn đề.",
+      "Tôi đã kèm một hướng dẫn ngắn.",
+      "Báo tôi nếu còn thiếu gì nhé."
+    ],
+    "examples": [
+      "Here's the latest model and the issue list.",
+      "I've included a short readme.",
+      "Let me know if anything is missing."
+    ],
+    "commonError": {
+      "original": "I've include a short readme.",
+      "correction": "I've included a short readme."
+    },
+    "transfer": "Give a handover that identifies the files and the next contact.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How can the receiver ask a question?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-078",
+    "day": 78,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "reflex",
+    "title": "Listen and confirm feedback",
+    "titleVi": "Nghe và xác nhận góp ý",
+    "goal": "I can listen and confirm feedback in a short exchange.",
+    "warmup": "What do you need to change?",
+    "turns": [
+      "What do you need to change?",
+      "What should remain as it is?",
+      "Which change happens first?",
+      "What will you send for a second look?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'll update the labels first.",
+        "meaningVi": "Tôi sẽ cập nhật nhãn trước.",
+        "example": "I'll update the labels first."
+      },
+      {
+        "phrase": "Just to confirm, keep the layout?",
+        "meaningVi": "Để xác nhận lại, giữ nguyên bố cục phải không?",
+        "example": "Just to confirm, keep the layout?"
+      },
+      {
+        "phrase": "I'll send the revision for another check.",
+        "meaningVi": "Tôi sẽ gửi bản sửa để kiểm tra lại.",
+        "example": "I'll send the revision for another check."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi sẽ cập nhật nhãn trước.",
+      "Để xác nhận lại, giữ nguyên bố cục phải không?",
+      "Tôi sẽ gửi bản sửa để kiểm tra lại."
+    ],
+    "examples": [
+      "I'll update the labels first.",
+      "Just to confirm, keep the layout?",
+      "I'll send the revision for another check."
+    ],
+    "commonError": {
+      "original": "I will send revision for check again.",
+      "correction": "I'll send the revision for another check."
+    },
+    "transfer": "Read back feedback about file names and drawing notes.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What will you send for a second look?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-079",
+    "day": 79,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "meeting",
+    "title": "Explain status to a client",
+    "titleVi": "Giải thích tiến độ với khách hàng",
+    "goal": "I can explain status to a client in a short exchange.",
+    "warmup": "What can you confirm today?",
+    "turns": [
+      "What can you confirm today?",
+      "Which part is still under review?",
+      "What update can you promise?",
+      "When will the client hear from you?"
+    ],
+    "phrases": [
+      {
+        "phrase": "The review is in progress.",
+        "meaningVi": "Việc rà soát đang diễn ra.",
+        "example": "The review is in progress."
+      },
+      {
+        "phrase": "We're still checking one item.",
+        "meaningVi": "Chúng tôi vẫn đang kiểm tra một mục.",
+        "example": "We're still checking one item."
+      },
+      {
+        "phrase": "We'll share an update on Monday.",
+        "meaningVi": "Chúng tôi sẽ gửi cập nhật vào thứ Hai.",
+        "example": "We'll share an update on Monday."
+      }
+    ],
+    "recallPrompts": [
+      "Việc rà soát đang diễn ra.",
+      "Chúng tôi vẫn đang kiểm tra một mục.",
+      "Chúng tôi sẽ gửi cập nhật vào thứ Hai."
+    ],
+    "examples": [
+      "The review is in progress.",
+      "We're still checking one item.",
+      "We'll share an update on Monday."
+    ],
+    "commonError": {
+      "original": "We're still check one item.",
+      "correction": "We're still checking one item."
+    },
+    "transfer": "Give a client-friendly update without technical detail or unconfirmed promises.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘When will the client hear from you?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-080",
+    "day": 80,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "daily",
+    "title": "Follow up on a request",
+    "titleVi": "Hỏi lại về yêu cầu",
+    "goal": "I can follow up on a request in a short exchange.",
+    "warmup": "What are you following up on?",
+    "turns": [
+      "What are you following up on?",
+      "When did you contact us before?",
+      "Which detail do you need?",
+      "How do you thank the person?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I'm following up on my request.",
+        "meaningVi": "Tôi liên hệ lại về yêu cầu trước.",
+        "example": "I'm following up on my request."
+      },
+      {
+        "phrase": "Have you had a chance to check?",
+        "meaningVi": "Bạn đã có dịp kiểm tra chưa?",
+        "example": "Have you had a chance to check?"
+      },
+      {
+        "phrase": "Thanks for looking into it.",
+        "meaningVi": "Cảm ơn bạn đã xem xét.",
+        "example": "Thanks for looking into it."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi liên hệ lại về yêu cầu trước.",
+      "Bạn đã có dịp kiểm tra chưa?",
+      "Cảm ơn bạn đã xem xét."
+    ],
+    "examples": [
+      "I'm following up on my request.",
+      "Have you had a chance to check?",
+      "Thanks for looking into it."
+    ],
+    "commonError": {
+      "original": "Have you had a chance check?",
+      "correction": "Have you had a chance to check?"
+    },
+    "transfer": "Follow up on an appointment politely after two days.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How do you thank the person?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-081",
+    "day": 81,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "review",
+    "title": "Combine feedback and follow-up",
+    "titleVi": "Ôn góp ý và theo dõi",
+    "goal": "I can combine feedback and follow-up in a short exchange.",
+    "warmup": "What changed since the last review?",
+    "turns": [
+      "What changed since the last review?",
+      "What is still open?",
+      "What should the recipient check?",
+      "When is the next update?"
+    ],
+    "phrases": [
+      {
+        "phrase": "I flagged them in the notes.",
+        "meaningVi": "Tôi đã đánh dấu trong ghi chú.",
+        "example": "I flagged them in the notes."
+      },
+      {
+        "phrase": "Let me know if anything is missing.",
+        "meaningVi": "Báo tôi nếu còn thiếu gì nhé.",
+        "example": "Let me know if anything is missing."
+      },
+      {
+        "phrase": "We'll share an update on Monday.",
+        "meaningVi": "Chúng tôi sẽ gửi cập nhật vào thứ Hai.",
+        "example": "We'll share an update on Monday."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi đã đánh dấu trong ghi chú.",
+      "Báo tôi nếu còn thiếu gì nhé.",
+      "Chúng tôi sẽ gửi cập nhật vào thứ Hai."
+    ],
+    "examples": [
+      "I flagged them in the notes.",
+      "Let me know if anything is missing.",
+      "We'll share an update on Monday."
+    ],
+    "commonError": {
+      "original": "I flagged in notes them.",
+      "correction": "I flagged them in the notes."
+    },
+    "transfer": "Write a short follow-up after a review and read it aloud.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘When is the next update?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-082",
+    "day": 82,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "bim",
+    "title": "Run a coordination simulation",
+    "titleVi": "Mô phỏng điều phối BIM",
+    "goal": "I can run a coordination simulation in a short exchange.",
+    "warmup": "How will you open the meeting?",
+    "turns": [
+      "How will you open the meeting?",
+      "Which issue should be discussed first?",
+      "What input is still missing?",
+      "Who is doing what, and by when?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Let's start with the open issues.",
+        "meaningVi": "Bắt đầu với các vấn đề còn mở nhé.",
+        "example": "Let's start with the open issues."
+      },
+      {
+        "phrase": "Could you confirm the model version?",
+        "meaningVi": "Bạn xác nhận phiên bản mô hình được không?",
+        "example": "Could you confirm the model version?"
+      },
+      {
+        "phrase": "I'll summarize the actions.",
+        "meaningVi": "Tôi sẽ tóm tắt các đầu việc.",
+        "example": "I'll summarize the actions."
+      }
+    ],
+    "recallPrompts": [
+      "Bắt đầu với các vấn đề còn mở nhé.",
+      "Bạn xác nhận phiên bản mô hình được không?",
+      "Tôi sẽ tóm tắt các đầu việc."
+    ],
+    "examples": [
+      "Let's start with the open issues.",
+      "Could you confirm the model version?",
+      "I'll summarize the actions."
+    ],
+    "commonError": {
+      "original": "Let's to start with the open issues.",
+      "correction": "Let's start with the open issues."
+    },
+    "transfer": "Lead a short coordination meeting with one unexpected file change.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Who is doing what, and by when?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-083",
+    "day": 83,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "daily",
+    "title": "Welcome a visitor",
+    "titleVi": "Đón khách",
+    "goal": "I can welcome a visitor in a short exchange.",
+    "warmup": "How do you greet the visitor?",
+    "turns": [
+      "How do you greet the visitor?",
+      "What can you offer?",
+      "Where will the meeting take place?",
+      "What can you say if the room isn't ready?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Thanks for coming in today.",
+        "meaningVi": "Cảm ơn bạn đã ghé hôm nay.",
+        "example": "Thanks for coming in today."
+      },
+      {
+        "phrase": "Can I get you some water?",
+        "meaningVi": "Bạn dùng chút nước nhé?",
+        "example": "Can I get you some water?"
+      },
+      {
+        "phrase": "I'll show you to the meeting room.",
+        "meaningVi": "Tôi sẽ đưa bạn đến phòng họp.",
+        "example": "I'll show you to the meeting room."
+      }
+    ],
+    "recallPrompts": [
+      "Cảm ơn bạn đã ghé hôm nay.",
+      "Bạn dùng chút nước nhé?",
+      "Tôi sẽ đưa bạn đến phòng họp."
+    ],
+    "examples": [
+      "Thanks for coming in today.",
+      "Can I get you some water?",
+      "I'll show you to the meeting room."
+    ],
+    "commonError": {
+      "original": "I'll show to you the meeting room.",
+      "correction": "I'll show you to the meeting room."
+    },
+    "transfer": "Welcome a visitor while the person they are meeting is delayed.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What can you say if the room isn't ready?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-084",
+    "day": 84,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "office",
+    "title": "Handle an unexpected question",
+    "titleVi": "Xử lý câu hỏi bất ngờ",
+    "goal": "I can handle an unexpected question in a short exchange.",
+    "warmup": "Which part of the answer do you know?",
+    "turns": [
+      "Which part of the answer do you know?",
+      "What needs checking?",
+      "Who can verify it?",
+      "When will you reply?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Let me check and get back to you.",
+        "meaningVi": "Để tôi kiểm tra rồi phản hồi.",
+        "example": "Let me check and get back to you."
+      },
+      {
+        "phrase": "I can confirm the file date.",
+        "meaningVi": "Tôi có thể xác nhận ngày của tệp.",
+        "example": "I can confirm the file date."
+      },
+      {
+        "phrase": "I'll reply by tomorrow morning.",
+        "meaningVi": "Tôi sẽ phản hồi trước sáng mai.",
+        "example": "I'll reply by tomorrow morning."
+      }
+    ],
+    "recallPrompts": [
+      "Để tôi kiểm tra rồi phản hồi.",
+      "Tôi có thể xác nhận ngày của tệp.",
+      "Tôi sẽ phản hồi trước sáng mai."
+    ],
+    "examples": [
+      "Let me check and get back to you.",
+      "I can confirm the file date.",
+      "I'll reply by tomorrow morning."
+    ],
+    "commonError": {
+      "original": "I'll get back you tomorrow.",
+      "correction": "I'll get back to you tomorrow."
+    },
+    "transfer": "Respond to a request for an unverified quantity without guessing.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘When will you reply?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-085",
+    "day": 85,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "reflex",
+    "title": "Recover when you miss a question",
+    "titleVi": "Xử lý khi nghe sót",
+    "goal": "I can recover when you miss a question in a short exchange.",
+    "warmup": "Which part of my question was unclear?",
+    "turns": [
+      "Which part of my question was unclear?",
+      "Which revision did I mean?",
+      "Can you restate the question?",
+      "What are the two parts of your response?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Could you repeat the last part?",
+        "meaningVi": "Bạn nhắc lại phần cuối được không?",
+        "example": "Could you repeat the last part?"
+      },
+      {
+        "phrase": "Do you mean the current revision?",
+        "meaningVi": "Ý bạn là bản sửa hiện tại à?",
+        "example": "Do you mean the current revision?"
+      },
+      {
+        "phrase": "Let me answer that in two parts.",
+        "meaningVi": "Để tôi trả lời theo hai phần.",
+        "example": "Let me answer that in two parts."
+      }
+    ],
+    "recallPrompts": [
+      "Bạn nhắc lại phần cuối được không?",
+      "Ý bạn là bản sửa hiện tại à?",
+      "Để tôi trả lời theo hai phần."
+    ],
+    "examples": [
+      "Could you repeat the last part?",
+      "Do you mean the current revision?",
+      "Let me answer that in two parts."
+    ],
+    "commonError": {
+      "original": "Can you repeat again the last part?",
+      "correction": "Could you repeat the last part?"
+    },
+    "transfer": "Ask for a repeat after a fast question, then give one clear answer.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What are the two parts of your response?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-086",
+    "day": 86,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "meeting",
+    "title": "Close a meeting with actions",
+    "titleVi": "Chốt họp bằng đầu việc",
+    "goal": "I can close a meeting with actions in a short exchange.",
+    "warmup": "What decisions need a recap?",
+    "turns": [
+      "What decisions need a recap?",
+      "Who owns the review?",
+      "When is the updated file due?",
+      "What will you include in the summary?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Before we finish, let's confirm the actions.",
+        "meaningVi": "Trước khi kết thúc, hãy xác nhận đầu việc.",
+        "example": "Before we finish, let's confirm the actions."
+      },
+      {
+        "phrase": "Alex will review it by Thursday.",
+        "meaningVi": "Alex sẽ xem trước hết thứ Năm.",
+        "example": "Alex will review it by Thursday."
+      },
+      {
+        "phrase": "I'll send a short summary.",
+        "meaningVi": "Tôi sẽ gửi tóm tắt ngắn.",
+        "example": "I'll send a short summary."
+      }
+    ],
+    "recallPrompts": [
+      "Trước khi kết thúc, hãy xác nhận đầu việc.",
+      "Alex sẽ xem trước hết thứ Năm.",
+      "Tôi sẽ gửi tóm tắt ngắn."
+    ],
+    "examples": [
+      "Before we finish, let's confirm the actions.",
+      "Alex will review it by Thursday.",
+      "I'll send a short summary."
+    ],
+    "commonError": {
+      "original": "Alex will reviews it by Thursday.",
+      "correction": "Alex will review it by Thursday."
+    },
+    "transfer": "Close a meeting with two owners and two deadlines.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What will you include in the summary?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-087",
+    "day": 87,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "daily",
+    "title": "Handle a last-minute change",
+    "titleVi": "Xử lý đổi kế hoạch phút chót",
+    "goal": "I can handle a last-minute change in a short exchange.",
+    "warmup": "What plan needs to change?",
+    "turns": [
+      "What plan needs to change?",
+      "How much later should we meet?",
+      "What if I can't make the new time?",
+      "How will you confirm the final time?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Something came up.",
+        "meaningVi": "Tôi có việc đột xuất.",
+        "example": "Something came up."
+      },
+      {
+        "phrase": "Can we move it back an hour?",
+        "meaningVi": "Mình dời muộn một giờ được không?",
+        "example": "Can we move it back an hour?"
+      },
+      {
+        "phrase": "Thanks for being flexible.",
+        "meaningVi": "Cảm ơn bạn đã linh động.",
+        "example": "Thanks for being flexible."
+      }
+    ],
+    "recallPrompts": [
+      "Tôi có việc đột xuất.",
+      "Mình dời muộn một giờ được không?",
+      "Cảm ơn bạn đã linh động."
+    ],
+    "examples": [
+      "Something came up.",
+      "Can we move it back an hour?",
+      "Thanks for being flexible."
+    ],
+    "commonError": {
+      "original": "Can we push back it an hour?",
+      "correction": "Can we move it back an hour?"
+    },
+    "transfer": "Reschedule a social plan, then reuse the same language for a team check-in.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘How will you confirm the final time?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-088",
+    "day": 88,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "review",
+    "title": "Switch from social to work",
+    "titleVi": "Ôn chuyển ngữ cảnh",
+    "goal": "I can switch from social to work in a short exchange.",
+    "warmup": "How would you change lunch plans?",
+    "turns": [
+      "How would you change lunch plans?",
+      "How would you change a work meeting?",
+      "What can you confirm now?",
+      "What needs a written follow-up?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Can we move it back an hour?",
+        "meaningVi": "Mình dời muộn một giờ được không?",
+        "example": "Can we move it back an hour?"
+      },
+      {
+        "phrase": "Let me check and get back to you.",
+        "meaningVi": "Để tôi kiểm tra rồi phản hồi.",
+        "example": "Let me check and get back to you."
+      },
+      {
+        "phrase": "I'll send a short summary.",
+        "meaningVi": "Tôi sẽ gửi tóm tắt ngắn.",
+        "example": "I'll send a short summary."
+      }
+    ],
+    "recallPrompts": [
+      "Mình dời muộn một giờ được không?",
+      "Để tôi kiểm tra rồi phản hồi.",
+      "Tôi sẽ gửi tóm tắt ngắn."
+    ],
+    "examples": [
+      "Can we move it back an hour?",
+      "Let me check and get back to you.",
+      "I'll send a short summary."
+    ],
+    "commonError": {
+      "original": "I'll send to you a summary tomorrow.",
+      "correction": "I'll send you a summary tomorrow."
+    },
+    "transfer": "Use one phrase in a casual exchange and in a meeting.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘What needs a written follow-up?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-089",
+    "day": 89,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "review",
+    "title": "Consolidate your useful phrases",
+    "titleVi": "Củng cố cụm từ hữu ích",
+    "goal": "I can consolidate your useful phrases in a short exchange.",
+    "warmup": "Which phrase helps when you miss a detail?",
+    "turns": [
+      "Which phrase helps when you miss a detail?",
+      "How can you acknowledge another view?",
+      "How do you announce that the model is ready?",
+      "Which phrase was hardest to recall without help?"
+    ],
+    "phrases": [
+      {
+        "phrase": "Could you be more specific?",
+        "meaningVi": "Bạn nói cụ thể hơn được không?",
+        "example": "Could you be more specific?"
+      },
+      {
+        "phrase": "I see your point.",
+        "meaningVi": "Tôi hiểu ý bạn.",
+        "example": "I see your point."
+      },
+      {
+        "phrase": "The model is ready for review.",
+        "meaningVi": "Mô hình đã sẵn sàng để rà soát.",
+        "example": "The model is ready for review."
+      }
+    ],
+    "recallPrompts": [
+      "Bạn nói cụ thể hơn được không?",
+      "Tôi hiểu ý bạn.",
+      "Mô hình đã sẵn sàng để rà soát."
+    ],
+    "examples": [
+      "Could you be more specific?",
+      "I see your point.",
+      "The model is ready for review."
+    ],
+    "commonError": {
+      "original": "The model is ready to review it.",
+      "correction": "The model is ready for review."
+    },
+    "transfer": "Choose a common difficulty and practice it in two fresh mini-dialogues.",
+    "checkpoint": false,
+    "selfCheck": "I can respond to “‘Which phrase was hardest to recall without help?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  },
+  {
+    "id": "day-090",
+    "day": 90,
+    "phase": 3,
+    "band": "A2–B1",
+    "category": "checkpoint",
+    "title": "Day 90 checkpoint and next plan",
+    "titleVi": "Kiểm tra ngày 90 và kế hoạch mới",
+    "goal": "I can day 90 checkpoint and next plan in a short exchange.",
+    "warmup": "Can you introduce yourself and explain your current task?",
+    "turns": [
+      "Can you introduce yourself and explain your current task?",
+      "Can you hear and confirm a changed time or location?",
+      "Can you explain an issue, compare options and respond to a question?",
+      "Can you close with an owner and a deadline?"
+    ],
+    "phrases": [
+      {
+        "phrase": "We're still checking one item.",
+        "meaningVi": "Chúng tôi vẫn đang kiểm tra một mục.",
+        "example": "We're still checking one item."
+      },
+      {
+        "phrase": "We could also change the route.",
+        "meaningVi": "Mình cũng có thể đổi hướng tuyến.",
+        "example": "We could also change the route."
+      },
+      {
+        "phrase": "Before we finish, let's confirm the actions.",
+        "meaningVi": "Trước khi kết thúc, hãy xác nhận đầu việc.",
+        "example": "Before we finish, let's confirm the actions."
+      }
+    ],
+    "recallPrompts": [
+      "Chúng tôi vẫn đang kiểm tra một mục.",
+      "Mình cũng có thể đổi hướng tuyến.",
+      "Trước khi kết thúc, hãy xác nhận đầu việc."
+    ],
+    "examples": [
+      "We're still checking one item.",
+      "We could also change the route.",
+      "Before we finish, let's confirm the actions."
+    ],
+    "commonError": {
+      "original": "We could also changing the route.",
+      "correction": "We could also change the route."
+    },
+    "transfer": "Choose one listening, speaking or BIM task for the next month and define how you'll check it.",
+    "checkpoint": true,
+    "selfCheck": "I can respond to “‘Can you close with an owner and a deadline?’” without reading.",
+    "rubric": [
+      "I needed several prompts.",
+      "I answered after one hint.",
+      "I answered independently.",
+      "I reused the language in the new situation."
+    ]
+  }
+]
