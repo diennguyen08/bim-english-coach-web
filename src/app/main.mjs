@@ -172,6 +172,9 @@ async function saveReport(session, replace) {
     if (!proposed) return
     const result = await mutate(data => completeSession(data, session.id, proposed.data, proposed.source, replace ? session.report : null), false)
     ui.report = null
+    ui.day = null
+    ui.topic = null
+    ui.level = null
     go('progress')
     notify(result === 'duplicate'
       ? t('Báo cáo này đã có trong lịch sử.', 'This report is already saved.')

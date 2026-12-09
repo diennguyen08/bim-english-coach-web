@@ -28,12 +28,13 @@ const mistake = object({
 const reviewResult = object({
   item_id: id, outcome: choices('independent', 'hinted', 'forgot'), evidence: string(300, 0),
 })
-export const reportSchema = object({
+const reportFields = {
   schema_version: choices(1), session_id: id, lesson_id: lesson, summary: string(1200),
   completed_tasks: integer(50), independent_tasks: integer(50), minutes: nullable(counts),
   new_phrases: array(phrase, 5), errors: array(mistake, 3), review_results: array(reviewResult, 10),
   scores, evidence, next_focus: string(500, 0),
-})
+}
+export const reportSchema = object({ ...reportFields, next_lesson_id: lesson }, Object.keys(reportFields))
 const profileFields = {
   id, nativeLanguage: choices('vi'), selfAssessedLevel: choices(...levels), assessedLevel: nullable(choices(...levels)),
   profession: string(120), discipline: string(80, 0), tools: string(150, 0),

@@ -2,7 +2,7 @@ import { h, div, button, link, field, input, select, heading, panel, status, for
 import { dueItems, emptyScores, recommendedLevel } from '../domain/learning.mjs'
 import { parseJson, skills, validateReport } from '../domain/contracts.mjs'
 import { today, elapsed, pauseSession } from '../domain/state.mjs'
-import { sessionPrompt } from '../providers/bridge.mjs'
+import { recentResults, sessionPrompt } from '../providers/bridge.mjs'
 import { canonical } from '../storage/database.mjs'
 
 
@@ -11,7 +11,9 @@ export function todayView(ctx) {
   const { t, state, lessons, ui, mutate, go } = ctx
   const profile = state.profiles[0]
   const completedIds = new Set(state.lessons.map(item => item.id))
-  const recommended = lessons.find(lesson => !completedIds.has(lesson.id)) ?? lessons.at(-1)
+  const lastReport = recentResults(state.sessions)[0]?.report
+  const planned = lessons.find(lesson => lesson.id === lastReport?.next_lesson_id)
+  const recommended = planned ?? lessons.find(lesson => !completedIds.has(lesson.id)) ?? lessons.at(-1)
   const draft = state.sessions.find(session => session.status === 'draft')
   const due = dueItems(state, today(state))
   const topics = [...new Set(lessons.map(lesson => lesson.category))]
@@ -27,6 +29,8 @@ export function todayView(ctx) {
     h('section', { class: 'hero' },
       div('hero-content', div('hero-meta', t('Bài', 'Day') + ' ' + choice.day + ' / 90', h('span', { class: 'divider' }), category(choice.category)),
         h('h2', {}, t(choice.titleVi, choice.title)), h('p', {}, t(choice.title, choice.goal)),
+        !draft && choice.id === recommended.id && lastReport?.next_focus &&
+          h('p', {}, h('strong', {}, t('Trọng tâm từ buổi trước', 'Focus from your last session') + ' · '), lastReport.next_focus),
         div('actions', draft
           ? link(t('Tiếp tục phiên học', 'Resume session'), '#learn/' + draft.id, 'button primary')
           : button(t('Luyện nói 1–1 · ' + profile.dailyMinutes + ' phút', 'One-to-one speaking · ' + profile.dailyMinutes + ' min'),
@@ -197,7 +201,9 @@ function bridgeView(ctx, session, lesson, context) {
   const box = h('textarea', {
     rows: 9, readonly: true, 'aria-label': t('Xem trước prompt', 'Prompt preview'),
   })
-  const active = () => sessionPrompt(master, state.profiles[0], session, lesson, context.filter(item => ui.share[item.id]))
+  const results = recentResults(state.sessions)
+  const active = () => sessionPrompt(master, state.profiles[0], session, lesson,
+    context.filter(item => ui.share[item.id]), ui.shareHistory ? results : [], ctx.lessons)
   box.value = active()
   return panel(t('Luyện nói 1–1 với ChatGPT Voice', 'One-to-one speaking with ChatGPT Voice'),
     h('ol', { class: 'instructions' },
@@ -209,6 +215,12 @@ function bridgeView(ctx, session, lesson, context) {
         'Answer in English or Vietnamese. Your teacher speaks English, models a correction when needed and waits for you to try again.'))),
     h('p', { class: 'muted' }, t('Chọn mục muốn chia sẻ. Dùng tình huống giả định và kiểm tra nội dung trước khi dán.',
       'Choose what to share. Use fictional situations and review the prompt before pasting.')),
+    results.length > 0 && h('label', { class: 'check' },
+      h('input', { type: 'checkbox', checked: ui.shareHistory, onChange: event => {
+        ui.shareHistory = event.target.checked
+        box.value = active()
+      } }), t('Dùng kết quả gần đây để điều chỉnh bài (' + results.length + ' buổi)',
+        'Adapt practice using recent results (' + results.length + ' sessions)')),
     context.map(item => h('label', { class: 'check' },
       h('input', { type: 'checkbox', checked: ui.share[item.id], onChange: event => {
         ui.share[item.id] = event.target.checked
@@ -278,6 +290,9 @@ function reportPanel(ctx, session, lesson, context) {
     ui.report && div('report-preview',
       h('h3', {}, t('Xem trước báo cáo', 'Report preview')),
       h('p', {}, ui.report.data.summary),
+      ui.report.data.next_lesson_id && h('p', {}, h('strong', {}, t('Bài đề xuất tiếp theo', 'Suggested next lesson') + ' · '),
+        ctx.lessons.find(item => item.id === ui.report.data.next_lesson_id)?.[t('titleVi', 'title')]),
+      ui.report.data.next_focus && h('p', {}, ui.report.data.next_focus),
       h('p', { class: 'muted' }, t('Độc lập / tổng nhiệm vụ: ', 'Independent / total tasks: ') + ui.report.data.independent_tasks + ' / ' + ui.report.data.completed_tasks),
       h('details', {}, h('summary', {}, t('Toàn bộ dữ liệu sẽ lưu', 'All data to save')), h('pre', {}, JSON.stringify(ui.report.data, null, 2))),
       hasConflict && status(t('Báo cáo khác với bản đang lưu. Đối chiếu trước khi thay thế.',
@@ -384,7 +399,7 @@ export function learnView(ctx, session) {
       turn: practice?.turn ?? 0,
       turns: Object.fromEntries((practice?.turns ?? []).map(entry => [entry.index, entry.outcome])),
       hints: Object.fromEntries((practice?.hints ?? []).map(index => [index, true])),
-      share: {},
+      share: {}, shareHistory: true,
       recall: Object.fromEntries((practice?.recall ?? []).map(entry => [entry.item_id, entry.outcome])),
       report: null, reportText: '', reportError: '', manual: session.mode !== 'chatgpt_bridge', manualData: null,
     })

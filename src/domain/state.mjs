@@ -3,7 +3,7 @@ import { canonical, emptyState } from '../storage/database.mjs'
 import { initialSchedule, localDate, mistakeKey, nextReview, phraseKey } from './learning.mjs'
 
 export const curriculumVersion = '3.0.0'
-export const appVersion = '3.2.0'
+export const appVersion = '3.3.0'
 export const uuid = () => crypto.randomUUID()
 export const now = () => new Date().toISOString()
 export const stamp = at => ({ createdAt: at, updatedAt: at })
