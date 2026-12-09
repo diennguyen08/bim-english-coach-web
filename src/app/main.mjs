@@ -2,6 +2,7 @@ import { h, div, button, link, status } from '../components/dom.mjs'
 import { openDatabase, transact } from '../storage/database.mjs'
 import { appVersion, elapsed, pauseSession, startSession, completeSession, today } from '../domain/state.mjs'
 import { dueItems } from '../domain/learning.mjs'
+import { nextWorkplaceSession } from '../domain/workplace.mjs'
 import { todayView, learnView, timerView } from '../features/study.mjs'
 import { vocabularyView, reviewView, progressView } from '../features/library.mjs'
 import { settingsView } from '../features/settings.mjs'
@@ -107,13 +108,19 @@ function render(focus = false) {
   }
 }
 
-async function start(lessonId, mode, level) {
+async function start(lessonId, mode, level, workplaceStep) {
   try {
     const id = await mutate(data => {
+      if (workplaceStep && !data.sessions.some(s => s.status === 'draft')) {
+        const next = nextWorkplaceSession(data.sessions)
+        if (next?.number !== workplaceStep || next.lessonId !== lessonId) {
+          throw new Error(t('Lộ trình đã thay đổi. Tải lại để mở buổi hiện tại.', 'Your plan has changed. Reload to open the current session.'))
+        }
+      }
       const due = dueItems(data, today(data)).slice(0, 3)
       const recent = [...data.mistakes].sort((a, b) => b.lastSeenAt.localeCompare(a.lastSeenAt)).slice(0, 3)
       const ids = [...new Set([...due, ...recent].map(item => item.id))]
-      return startSession(data, lessonId, mode, level, ids)
+      return startSession(data, lessonId, mode, level, ids, workplaceStep)
     }, false)
     go('learn/' + id)
   } catch (error) { notify(error.message, true) }

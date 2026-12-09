@@ -4,8 +4,44 @@ import { parseJson, skills, validateReport } from '../domain/contracts.mjs'
 import { today, elapsed, pauseSession } from '../domain/state.mjs'
 import { recentResults, sessionPrompt } from '../providers/bridge.mjs'
 import { canonical } from '../storage/database.mjs'
+import { nextWorkplaceSession, workplaceSteps } from '../domain/workplace.mjs'
 
+const workplaceResources = {
+  boss: ['A request from your boss', 'listening/a1/request-your-boss'],
+  clarify: ['Checking understanding', 'speaking/a1/checking-understanding'],
+  message: ['A voicemail message', 'listening/a1/voicemail-message'],
+  job: ['Talking about your job', 'speaking/a2/talking-about-your-job'],
+  time: ['Changing a meeting time', 'listening/a2/changing-meeting-time'],
+}
 
+function workplacePanel(ctx, session) {
+  const { t, lessons, state } = ctx
+  const draft = state.sessions.find(item => item.status === 'draft')
+  const current = session ?? (draft?.workplaceStep ? draft : null)
+  const next = nextWorkplaceSession(state.sessions)
+  const number = current?.workplaceStep ?? next?.number
+  const step = workplaceSteps[number - 1]
+  const lessonId = current?.lessonId ?? next?.lessonId
+  const lesson = lessons.find(item => item.id === lessonId)
+  const resource = workplaceResources[step?.source]
+  const profile = state.profiles[0]
+  return panel(t('Nghe giao việc và báo tiến độ', 'Understand assignments and give updates'),
+    step ? [
+      h('h3', {}, t('Buổi ', 'Session ') + number + '/14 · ' + t(...step.title)),
+      h('p', {}, t(step.practice, step.task)),
+      h('p', { class: 'muted' }, t('Bài ', 'Lesson ') + lesson.day + ' · ' + t(lesson.titleVi, lesson.title)),
+      resource && h('a', { href: 'https://learnenglish.britishcouncil.org/free-resources/' + resource[1],
+        target: '_blank', rel: 'noopener noreferrer' }, t('Học liệu · ', 'Practice material · ') + resource[0]),
+      session && h('p', {}, t('Buổi 15 phút: nghe ý chính 3 phút, nghe chi tiết 3 phút, đối thoại 6 phút, kiểm tra và lưu 3 phút.',
+        'For 15 minutes, spend 3 on gist, 3 on details, 6 on conversation and 3 on checking and saving.')),
+      !session && div('actions', draft
+        ? link(t('Tiếp tục buổi đang học', 'Resume current session'), '#learn/' + draft.id, 'button')
+        : button(t('Bắt đầu buổi ', 'Start session ') + number, () => ctx.start(lessonId, 'chatgpt_bridge',
+          recommendedLevel(state.sessions, lesson, profile.assessedLevel ?? profile.selfAssessedLevel, lessons), number), 'button primary')),
+    ] : h('p', {}, t('Đã hoàn thành 14 buổi. Chọn bài theo đề xuất mới nhất bên dưới.',
+      'All 14 sessions are complete. Continue with the latest lesson recommendation below.')),
+    link(t('Xem toàn bộ giáo trình và cách học', 'View the full study guide (Vietnamese)'), './workplace-guide.html', 'quiet-link'))
+}
 
 export function todayView(ctx) {
   const { t, state, lessons, ui, mutate, go } = ctx
@@ -26,6 +62,7 @@ export function todayView(ctx) {
     div('intro', heading(t('Hôm nay học gì?', 'What are you learning today?'),
       t('Dành vài phút luyện nói tiếng Anh cho công việc và đời sống.', 'Take a few minutes to practice English for work and everyday life.')),
       div('date-chip', new Intl.DateTimeFormat(state.settings[0].language, { dateStyle: 'full', timeZone: profile.timezone }).format(new Date()))),
+    workplacePanel(ctx),
     h('section', { class: 'hero' },
       div('hero-content', div('hero-meta', t('Bài', 'Day') + ' ' + choice.day + ' / 90', h('span', { class: 'divider' }), category(choice.category)),
         h('h2', {}, t(choice.titleVi, choice.title)), h('p', {}, t(choice.title, choice.goal)),
@@ -410,6 +447,7 @@ export function learnView(ctx, session) {
     div('learn-head', div('', link(t('← Hôm nay', '← Today'), '#today', 'quiet-link'),
       heading(lesson.day + ' · ' + t(lesson.titleVi, lesson.title), lesson.goal)),
       session.status === 'draft' && timerView(ctx, session)),
+    session.workplaceStep && workplacePanel(ctx, session),
     session.status === 'draft' && recallView(ctx, session, context),
     session.status === 'draft' && button(session.mode === 'offline' ?
       t('Chuyển sang ChatGPT Voice', 'Switch to ChatGPT Voice') :

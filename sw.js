@@ -1,7 +1,7 @@
 const scope = new URL(self.registration.scope)
 const prefix = 'bim-english-coach:' + scope.pathname + ':'
-const cacheName = prefix + '433ad4ab8fcbccb8'
-const assets = ["icon-192.png","icon-512.png","index.html","lessons.json","manifest.webmanifest","master-prompt.md","src/app/main.mjs","src/components/dom.mjs","src/domain/contracts.mjs","src/domain/learning.mjs","src/domain/state.mjs","src/features/library.mjs","src/features/settings.mjs","src/features/study.mjs","src/providers/bridge.mjs","src/storage/database.mjs","style.css"]
+const cacheName = prefix + '45f0b7c979bca56c'
+const assets = ["icon-192.png","icon-512.png","index.html","lessons.json","manifest.webmanifest","master-prompt.md","src/app/main.mjs","src/components/dom.mjs","src/domain/contracts.mjs","src/domain/learning.mjs","src/domain/state.mjs","src/domain/workplace.mjs","src/features/library.mjs","src/features/settings.mjs","src/features/study.mjs","src/providers/bridge.mjs","src/storage/database.mjs","style.css","workplace-guide.html"]
 const allow = new Set(assets.map(path => new URL(path, scope).href))
 const shell = new URL('index.html', scope).href
 

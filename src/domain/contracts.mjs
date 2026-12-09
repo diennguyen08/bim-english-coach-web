@@ -67,7 +67,7 @@ const sessionFields = {
   source, contextIds: array(id, 10), elapsedMs: integer(36000000), runningSince: nullable(instant),
   level: choices(...levels), note: string(1000, 0), ...stamp,
 }
-const sessionSchema = object({ ...sessionFields, practice }, Object.keys(sessionFields))
+const sessionSchema = object({ ...sessionFields, practice, workplaceStep: integer(14, 1) }, Object.keys(sessionFields))
 const stores = {
   profiles: array(profileSchema, 1),
   settings: array(object({

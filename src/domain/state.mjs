@@ -3,7 +3,7 @@ import { canonical, emptyState } from '../storage/database.mjs'
 import { initialSchedule, localDate, mistakeKey, nextReview, phraseKey } from './learning.mjs'
 
 export const curriculumVersion = '3.0.0'
-export const appVersion = '3.3.0'
+export const appVersion = '3.4.0'
 export const uuid = () => crypto.randomUUID()
 export const now = () => new Date().toISOString()
 export const stamp = at => ({ createdAt: at, updatedAt: at })
@@ -28,12 +28,13 @@ export function updateProfile(state, fields, language, maintenanceDays = 30) {
   validate(backupSchema.properties.stores.properties.settings, state.settings)
 }
 
-export function startSession(state, lessonId, mode, level, contextIds) {
+export function startSession(state, lessonId, mode, level, contextIds, workplaceStep) {
   const existing = state.sessions.find(s => s.status === 'draft')
   if (existing) return existing.id
   const at = now()
   const session = {
     id: uuid(), profileId: state.profiles[0].id, lessonId, mode, level, contextIds,
+    ...(workplaceStep ? { workplaceStep } : {}),
     localDate: today(state), startedAt: at, endedAt: null, minutes: null, status: 'draft',
     reportVersion: null, report: null, source: 'self', elapsedMs: 0, runningSince: at, note: '', ...stamp(at),
   }
