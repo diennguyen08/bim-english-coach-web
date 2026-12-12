@@ -2,9 +2,9 @@ import { h, div, button, link, field, input, select, heading, panel, status, for
 import { dueItems, emptyScores, recommendedLevel } from '../domain/learning.mjs'
 import { parseJson, skills, validateReport } from '../domain/contracts.mjs'
 import { today, elapsed, pauseSession } from '../domain/state.mjs'
-import { recentResults, sessionPrompt } from '../providers/bridge.mjs'
+import { sessionPrompt } from '../providers/bridge.mjs'
 import { canonical } from '../storage/database.mjs'
-import { nextWorkplaceSession, workplaceSteps } from '../domain/workplace.mjs'
+import { dailyPlan, nextWorkplaceSession, recentResults, workplaceSteps } from '../domain/workplace.mjs'
 
 const workplaceResources = {
   boss: ['A request from your boss', 'listening/a1/request-your-boss'],
@@ -18,19 +18,21 @@ function workplacePanel(ctx, session) {
   const { t, lessons, state } = ctx
   const draft = state.sessions.find(item => item.status === 'draft')
   const current = session ?? (draft?.workplaceStep ? draft : null)
-  const next = nextWorkplaceSession(state.sessions)
+  const next = nextWorkplaceSession(state.sessions, ctx.coachPlan)
   const number = current?.workplaceStep ?? next?.number
   const step = workplaceSteps[number - 1]
   const lessonId = current?.lessonId ?? next?.lessonId
   const lesson = lessons.find(item => item.id === lessonId)
   const resource = workplaceResources[step?.source]
   const profile = state.profiles[0]
+  const plan = dailyPlan(state.sessions, ctx.coachPlan)
+  const reviewed = plan?.reviewed && plan.lessonId === lessonId && current?.status !== 'completed'
   return panel(t('Nghe giao việc và báo tiến độ', 'Understand assignments and give updates'),
     step ? [
-      h('h3', {}, t('Buổi ', 'Session ') + number + '/14 · ' + t(...step.title)),
-      h('p', {}, t(step.practice, step.task)),
+      h('h3', {}, t('Buổi ', 'Session ') + number + '/14 · ' + (reviewed ? t('Kế hoạch đã duyệt', 'Reviewed plan') : t(...step.title))),
+      h('p', {}, reviewed ? plan.focus : t(step.practice, step.task)),
       h('p', { class: 'muted' }, t('Bài ', 'Lesson ') + lesson.day + ' · ' + t(lesson.titleVi, lesson.title)),
-      resource && h('a', { href: 'https://learnenglish.britishcouncil.org/free-resources/' + resource[1],
+      resource && !reviewed && h('a', { href: 'https://learnenglish.britishcouncil.org/free-resources/' + resource[1],
         target: '_blank', rel: 'noopener noreferrer' }, t('Học liệu · ', 'Practice material · ') + resource[0]),
       session && h('p', {}, t('Với buổi 15 phút, dành khoảng 1 phút nhận việc, 12 phút đối thoại và 2 phút tự xử lý một yêu cầu mới. Bạn có thể tiếp tục nói khi hết bài.',
         'For a 15-minute session, spend about 1 minute taking the assignment, 12 in conversation and 2 handling a fresh request. You can keep talking after the planned tasks.')),
@@ -47,8 +49,8 @@ export function todayView(ctx) {
   const { t, state, lessons, ui, mutate, go } = ctx
   const profile = state.profiles[0]
   const completedIds = new Set(state.lessons.map(item => item.id))
-  const lastReport = recentResults(state.sessions)[0]?.report
-  const planned = lessons.find(lesson => lesson.id === lastReport?.next_lesson_id)
+  const plan = dailyPlan(state.sessions, ctx.coachPlan)
+  const planned = lessons.find(lesson => lesson.id === plan?.lessonId)
   const recommended = planned ?? lessons.find(lesson => !completedIds.has(lesson.id)) ?? lessons.at(-1)
   const draft = state.sessions.find(session => session.status === 'draft')
   const due = dueItems(state, today(state))
@@ -56,6 +58,9 @@ export function todayView(ctx) {
   const shown = ui.topic ? lessons.filter(lesson => lesson.category === ui.topic) : lessons
   const suggested = shown.find(lesson => !completedIds.has(lesson.id)) ?? shown[0]
   const choice = ui.day ? lessons.find(item => item.id === ui.day) : ui.topic ? suggested : recommended
+  const workplace = !ui.day && !ui.topic ? nextWorkplaceSession(state.sessions, ctx.coachPlan) : null
+  const workplaceStep = workplace?.lessonId === choice.id ? workplace.number : undefined
+  const active = draft ? lessons.find(item => item.id === draft.lessonId) : choice
   const level = recommendedLevel(state.sessions, choice, profile.assessedLevel ?? profile.selfAssessedLevel, lessons)
   const category = ctx.category
   return [
@@ -64,14 +69,16 @@ export function todayView(ctx) {
       div('date-chip', new Intl.DateTimeFormat(state.settings[0].language, { dateStyle: 'full', timeZone: profile.timezone }).format(new Date()))),
     workplacePanel(ctx),
     h('section', { class: 'hero' },
-      div('hero-content', div('hero-meta', t('Bài', 'Day') + ' ' + choice.day + ' / 90', h('span', { class: 'divider' }), category(choice.category)),
-        h('h2', {}, t(choice.titleVi, choice.title)), h('p', {}, t(choice.title, choice.goal)),
-        !draft && choice.id === recommended.id && lastReport?.next_focus &&
-          h('p', {}, h('strong', {}, t('Trọng tâm từ buổi trước', 'Focus from your last session') + ' · '), lastReport.next_focus),
+      div('hero-content', div('hero-meta', t('Bài', 'Day') + ' ' + active.day + ' / 90', h('span', { class: 'divider' }), category(active.category)),
+        h('h2', {}, t(active.titleVi, active.title)), h('p', {}, t(active.title, active.goal)),
+        !draft && choice.id === recommended.id && plan && h('p', {},
+          h('strong', {}, plan.reviewed ? t('Kế hoạch đã duyệt', 'Reviewed plan') : t('Trọng tâm từ buổi trước', 'Focus from your last session')),
+          ' · ', plan.focus || t(...plan.exercise)),
+        !draft && choice.id === recommended.id && plan?.focus && !plan.reviewed && h('p', {}, t(...plan.exercise)),
         div('actions', draft
           ? link(t('Tiếp tục phiên học', 'Resume session'), '#learn/' + draft.id, 'button primary')
           : button(t('Luyện nói 1–1 · ' + profile.dailyMinutes + ' phút', 'One-to-one speaking · ' + profile.dailyMinutes + ' min'),
-            () => ctx.start(choice.id, 'chatgpt_bridge', ui.level ?? level), 'button primary')),
+            () => ctx.start(choice.id, 'chatgpt_bridge', ui.level ?? level, workplaceStep), 'button primary')),
       ),
       div('hero-art', div('art-orbit'), div('art-orbit inner'), div('art-disc', h('span', {}, 'Aa'))),
     ),
@@ -240,7 +247,7 @@ function bridgeView(ctx, session, lesson, context) {
   })
   const results = recentResults(state.sessions)
   const active = () => sessionPrompt(master, state.profiles[0], session, lesson,
-    context.filter(item => ui.share[item.id]), ui.shareHistory ? results : [], ctx.lessons)
+    context.filter(item => ui.share[item.id]), ui.shareHistory ? results : [], ctx.lessons, ctx.coachPlan)
   box.value = active()
   return panel(t('Luyện nói 1–1 với ChatGPT Voice', 'One-to-one speaking with ChatGPT Voice'),
     h('ol', { class: 'instructions' },
@@ -473,7 +480,8 @@ export function learnView(ctx, session) {
       gapExercise(ctx, lesson),
       h('details', { class: 'panel' }, h('summary', {}, t('Tự kiểm tra và ghi chú', 'Self-check and notes')),
         h('p', { lang: 'en' }, lesson.selfCheck), h('ul', {}, lesson.rubric.map(item => h('li', { lang: 'en' }, item))),
-        field(t('Ghi chú riêng, lưu trên thiết bị', 'Private note, stored on this device'), h('textarea', { rows: 3, maxlength: 1000,
+        field(ctx.cloud ? t('Ghi chú riêng trong tài khoản', 'Private account note') :
+          t('Ghi chú riêng, lưu trên thiết bị', 'Private note, stored on this device'), h('textarea', { rows: 3, maxlength: 1000,
           value: session.note, onChange: event => ctx.saveNote(session.id, event.target.value) }))),
     ],
     session.status === 'draft' && session.mode === 'chatgpt_bridge' && bridgeView(ctx, session, lesson, context),

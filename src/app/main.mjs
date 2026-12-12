@@ -6,6 +6,8 @@ import { nextWorkplaceSession } from '../domain/workplace.mjs'
 import { todayView, learnView, timerView } from '../features/study.mjs'
 import { vocabularyView, reviewView, progressView } from '../features/library.mjs'
 import { settingsView } from '../features/settings.mjs'
+import { CloudStore, request } from '../storage/cloud.mjs'
+import { loginView } from '../features/account.mjs'
 
 const nav = {
   today: ['Hôm nay', 'Today', 'today'],
@@ -22,6 +24,7 @@ const categories = {
 const root = document.querySelector('#app')
 const message = document.querySelector('#notification')
 const ui = {}
+const cloud = document.documentElement.dataset.storage === 'cloud' ? new CloudStore() : null
 let state
 let db
 let lessons
@@ -50,11 +53,32 @@ function address() {
   return [request === 'learn' || Object.hasOwn(nav, request) ? request : 'today', id]
 }
 
+const readState = () => cloud ? cloud.read() : transact(db)
+
+async function logout() {
+  try {
+    await cloud.pending
+    await request('logout', 'POST', {})
+    changes?.postMessage('logout')
+    location.replace('./')
+  } catch (error) { notify(error.message, true) }
+}
+
 async function mutate(update, repaint = true) {
-  const result = await transact(db, data => {
+  const apply = data => {
     const outcome = update(data)
     return { state: data, outcome }
-  })
+  }
+  let result
+  try {
+    result = cloud ? await cloud.write(apply) : await transact(db, apply)
+  } catch (error) {
+    if (cloud && error.status === 401) {
+      state = null
+      loginView(root, startApp)
+    }
+    throw error
+  }
   state = result.state
   stale = false
   changes?.postMessage('changed')
@@ -75,6 +99,7 @@ function render(focus = false) {
   document.documentElement.lang = lang()
   const ctx = {
     t, state, ui, lessons, master, render, notify, mutate, go, latest: () => state,
+    cloud: Boolean(cloud), coachPlan: cloud?.plan, logout,
     category: key => t(...categories[key]), start, saveReport, toggleTimer, saveNote, savePractice,
     installAvailable: Boolean(installEvent), installApp,
   }
@@ -94,14 +119,21 @@ function render(focus = false) {
         href: '#' + key, class: 'nav-link', 'aria-current': activeRoute === key ? 'page' : null,
       }, icon(symbol), h('span', {}, t(vi, en))))),
     div('local-status', h('span', { class: 'dot', 'aria-hidden': true }),
-      h('span', {}, offlineReady ? t('Sẵn sàng offline', 'Offline ready') : t('Dữ liệu trên thiết bị', 'Local storage'))))
+      h('span', {}, cloud ? t('Đã đăng nhập · D1', 'Signed in · D1') :
+        offlineReady ? t('Sẵn sàng offline', 'Offline ready') : t('Dữ liệu trên thiết bị', 'Local storage'))))
   const upToDate = stale && button(t('Tải thay đổi từ tab khác', 'Load changes from another tab'), async () => {
-    state = await transact(db); stale = false; render(true)
+    try { state = await readState(); stale = false; render(true) } catch (error) { notify(error.message, true) }
   })
+  const transfer = !cloud && location.hostname === 'diennguyen08.github.io' && route !== 'learn' &&
+    div('hint', h('strong', {}, t('Bản lưu trên thiết bị', 'Device-only edition')),
+      hasProfile && h('p', {}, t('Để học tiếp trên nhiều máy, xuất backup JSON trong Cài đặt rồi nhập tệp sau khi đăng nhập.',
+        'Export a JSON backup in Settings, then import it after signing in to continue across devices.')),
+      div('actions', hasProfile && link(t('Mở Cài đặt', 'Open Settings'), '#settings', 'button'),
+        link(t('Mở bản đăng nhập', 'Open cloud edition'), 'https://bim-english-coach.diennguyen2708.workers.dev/', 'button primary')))
   root.replaceChildren(h('a', { class: 'skip', href: '#main', onClick: event => {
     event.preventDefault(); document.querySelector('main')?.focus()
   } }, t('Tới nội dung', 'Skip to content')), sidebar,
-  h('main', { id: 'main', class: hasProfile ? 'content' : 'content onboarding', tabindex: '-1' }, upToDate, content))
+  h('main', { id: 'main', class: hasProfile ? 'content' : 'content onboarding', tabindex: '-1' }, upToDate, transfer, content))
   if (focus) {
     document.querySelector('main h1')?.focus()
     window.scrollTo(0, 0)
@@ -112,7 +144,7 @@ async function start(lessonId, mode, level, workplaceStep) {
   try {
     const id = await mutate(data => {
       if (workplaceStep && !data.sessions.some(s => s.status === 'draft')) {
-        const next = nextWorkplaceSession(data.sessions)
+        const next = nextWorkplaceSession(data.sessions, cloud?.plan)
         if (next?.number !== workplaceStep || next.lessonId !== lessonId) {
           throw new Error(t('Lộ trình đã thay đổi. Tải lại để mở buổi hiện tại.', 'Your plan has changed. Reload to open the current session.'))
         }
@@ -202,10 +234,33 @@ window.addEventListener('beforeinstallprompt', event => {
   if (address()[0] === 'settings') render()
 })
 window.addEventListener('hashchange', async () => {
-  if (stale) { state = await transact(db); stale = false }
+  if (!state) return
+  if (stale || (cloud && address()[0] === 'today')) {
+    try { state = await readState(); stale = false } catch (error) {
+      if (cloud && error.status === 401) { location.reload(); return }
+      notify(error.message, true)
+    }
+  }
   render(true)
 })
-if (changes) changes.onmessage = () => { stale = true }
+if (changes) changes.onmessage = event => {
+  if (cloud && event.data === 'logout') { location.reload(); return }
+  stale = true
+}
+if (cloud) {
+  window.addEventListener('pageshow', event => { if (event.persisted) location.reload() })
+  document.addEventListener('visibilitychange', async () => {
+    if (document.hidden || !state?.profiles.length || address()[0] !== 'today') return
+    try {
+      state = await readState()
+      stale = false
+      if (address()[0] === 'today') render()
+    } catch (error) {
+      if (error.status === 401) location.reload()
+      else notify(error.message, true)
+    }
+  })
+}
 setInterval(() => {
   const clock = document.querySelector('#timer')
   if (!clock) return
@@ -220,20 +275,24 @@ async function fetchAsset(path, kind) {
   if (!response.ok) throw new Error('Could not load ' + path)
   return response[kind]()
 }
-try {
-  [db, lessons, master] = await Promise.all([
-    openDatabase(), fetchAsset('./lessons.json', 'json'), fetchAsset('./master-prompt.md', 'text'),
-  ])
-  state = await transact(db)
+async function startApp() {
+  state = await readState()
   root.removeAttribute('aria-busy')
   render()
-  if ('serviceWorker' in navigator) {
+  if (!cloud && 'serviceWorker' in navigator) {
     navigator.serviceWorker.register('./sw.js').then(() => navigator.serviceWorker.ready).then(() => {
       offlineReady = true
       const label = document.querySelector('.local-status span:last-child')
       if (label) label.textContent = t('Sẵn sàng offline', 'Offline ready')
     }).catch(() => {})
   }
+}
+try {
+  [db, lessons, master] = await Promise.all([
+    cloud ? null : openDatabase(), fetchAsset('./lessons.json', 'json'), fetchAsset('./master-prompt.md', 'text'),
+  ])
+  if (cloud && !(await request('session')).authenticated) loginView(root, startApp)
+  else await startApp()
 } catch (error) {
   root.removeAttribute('aria-busy')
   root.replaceChildren(h('main', { class: 'content' }, h('h1', {}, 'BIM English Coach'), status(error.message, true),

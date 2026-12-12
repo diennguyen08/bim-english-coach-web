@@ -1,21 +1,24 @@
 import { reportSchema } from '../domain/contracts.mjs'
-import { workplaceSteps } from '../domain/workplace.mjs'
+import { dailyPlan, workplaceSteps } from '../domain/workplace.mjs'
 
-export function recentResults(sessions) {
-  return sessions.filter(entry => entry.status === 'completed')
-    .sort((a, b) => b.endedAt.localeCompare(a.endedAt) || b.id.localeCompare(a.id))
-    .slice(0, 7)
-}
+export { recentResults } from '../domain/workplace.mjs'
 
-export function sessionPrompt(masterPrompt, profile, session, lesson, context, history = [], curriculum = []) {
+export function sessionPrompt(masterPrompt, profile, session, lesson, context, history = [], curriculum = [], coachPlan) {
   const safeProfile = { language: profile.nativeLanguage, profession: 'BIM Designer', level: session.level }
   const step = workplaceSteps[session.workplaceStep - 1]
+  const plan = dailyPlan(history, coachPlan)
+  const matching = plan && (!plan.lessonId || plan.lessonId === session.lessonId)
   const pack = {
     session_id: session.id, lesson_id: session.lessonId, learner: safeProfile,
     goal: lesson.goal, level: session.level, category: lesson.category, task: lesson.turns,
     answerExamples: lesson.phrases.map(p => p.phrase), transfer: lesson.transfer,
     minutes_available: profile.dailyMinutes,
-    workplace_practice: step && { session: session.workplaceStep, activity: step.task,
+    daily_practice: plan ? {
+      focus: matching ? plan.focus : undefined,
+      exercise: matching && plan.reviewed ? undefined : plan.exercise[1],
+      recurring_error_category: plan.recurring,
+    } : undefined,
+    workplace_practice: step && { session: session.workplaceStep, activity: matching && plan.reviewed ? plan.focus : step.task,
       next_planned_lesson: workplaceSteps[session.workplaceStep]?.lessonId },
     recent_results_newest_first: history.map(({ localDate, lessonId, workplaceStep, level, source, report }) => ({
       date: localDate, lesson: lessonId, level, source, independent: report.independent_tasks,

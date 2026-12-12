@@ -2,6 +2,7 @@ import { h, div, button, field, input, select, heading, panel, status, form, sub
 import { parseJson } from '../domain/contracts.mjs'
 import { backup, checkBackup, mergeBackup, profileDefaults, updateProfile } from '../domain/state.mjs'
 import { canonical, emptyState } from '../storage/database.mjs'
+import { CloudError } from '../storage/cloud.mjs'
 
 const maxBackup = 12 * 1024 * 1024
 const displayLanguage = language => [['vi', 'Tiếng Việt'], ['en', 'English']].find(([key]) => key === language)?.[1]
@@ -23,8 +24,8 @@ export function settingsView(ctx, onboarding = false) {
       await mutate(data => updateProfile(data, fields, locale, maintenanceDays))
       if (onboarding) routeData()
       notify(t('Đã lưu hồ sơ.', 'Profile saved.'))
-    } catch {
-      notify(t('Kiểm tra múi giờ và các thông tin hồ sơ.', 'Check your time zone and profile details.'), true)
+    } catch (error) {
+      notify(error instanceof CloudError ? error.message : t('Kiểm tra múi giờ và các thông tin hồ sơ.', 'Check your time zone and profile details.'), true)
     }
   }
   if (onboarding) {
@@ -54,7 +55,9 @@ export function settingsView(ctx, onboarding = false) {
     }
     return [
       div('onboarding-head', heading(t('Bắt đầu luyện tiếng Anh', 'Start practicing English'),
-        t('Tạo hồ sơ học trên thiết bị này. Bạn có thể sửa sau trong Cài đặt.', 'Create a learning profile on this device. You can edit it in Settings.')),
+        ctx.cloud ? t('Đã có tiến trình trên GitHub Pages? Nhập bản sao lưu JSON ở dưới hoặc tạo hồ sơ mới.',
+          'Already studying on GitHub Pages? Import your JSON backup below or create a new profile.') :
+          t('Tạo hồ sơ học trên thiết bị này. Bạn có thể sửa sau trong Cài đặt.', 'Create a learning profile on this device. You can edit it in Settings.')),
         button(displayLanguage(language === 'vi' ? 'en' : 'vi'), () => { ui.language = language === 'vi' ? 'en' : 'vi'; render() }, 'button compact')),
       panel(title, form(data => next(key === 'dailyMinutes' ? Number(data.get(key)) : String(data.get(key)).trim()),
         question,
@@ -64,10 +67,15 @@ export function settingsView(ctx, onboarding = false) {
         )),
         h('progress', { max: questions.length, value: step + 1, 'aria-label': t('Tiến độ tạo hồ sơ', 'Profile setup progress') })),
       backupPanel(ctx, routeData),
+      ctx.cloud && button(t('Đăng xuất', 'Sign out'), ctx.logout),
     ]
   }
   return [
     heading(t('Cài đặt và dữ liệu', 'Settings and data'), t('Quản lý hồ sơ, ngôn ngữ và bản sao lưu.', 'Manage your profile, language and backups.')),
+    ctx.cloud && panel(t('Tài khoản cá nhân', 'Personal account'),
+      h('p', {}, t('Bài học và báo cáo được lưu trên Cloudflare D1. Mở lại trang để tải thay đổi từ máy khác.',
+        'Your progress and reports are stored in Cloudflare D1. Refresh to load changes from another device.')),
+      button(t('Đăng xuất', 'Sign out'), ctx.logout)),
     panel(t('Hồ sơ học', 'Learning profile'),
       form(data => save({
         selfAssessedLevel: data.get('selfAssessedLevel'), discipline: data.get('discipline').trim(), tools: data.get('tools').trim(), role: data.get('role').trim(),
@@ -89,18 +97,18 @@ export function settingsView(ctx, onboarding = false) {
       field(t('Mục tiêu', 'Goals'), input('goals', profile.goals, { maxlength: 300 })),
       submit(t('Lưu cài đặt', 'Save settings')))),
     panel(t('ChatGPT và cài ứng dụng', 'ChatGPT and installation'),
-      h('p', {}, t('ChatGPT Voice dùng cầu nối thủ công. Đổi tài khoản ChatGPT không ảnh hưởng hồ sơ trên thiết bị.',
-        'Use ChatGPT Voice through the manual bridge. Switching ChatGPT accounts does not affect this profile.')),
+      h('p', {}, t('Sao chép prompt sang ChatGPT Voice và dán báo cáo vào đây sau buổi học.',
+        'Copy the prompt to ChatGPT Voice and paste your report here after practice.')),
       status(t('ChatGPT text trực tiếp: chưa xác minh.', 'Direct ChatGPT text: unverified.')),
       div('actions', ctx.installAvailable && button(t('Cài ứng dụng', 'Install app'), ctx.installApp),
-        navigator.storage?.persist && button(t('Yêu cầu lưu trữ lâu dài', 'Request persistent storage'), async () => {
+        !ctx.cloud && navigator.storage?.persist && button(t('Yêu cầu lưu trữ lâu dài', 'Request persistent storage'), async () => {
           try {
             const granted = await navigator.storage.persist()
             notify(granted ? t('Trình duyệt đã cấp quyền.', 'Persistent storage granted.') : t('Trình duyệt chưa cấp quyền.', 'The browser did not grant persistent storage.'))
           } catch (error) { notify(error.message, true) }
         }))),
     backupPanel(ctx),
-    panel(t('Xóa dữ liệu học', 'Delete learning data'),
+    !ctx.cloud && panel(t('Xóa dữ liệu học', 'Delete learning data'),
       h('p', { class: 'muted' }, t('Nếu cần giữ một bản sao, hãy xuất backup trước.', 'Export a backup first if you want to keep a copy.')),
       button(t('Xóa dữ liệu trên thiết bị', 'Delete local data'), async () => {
         const word = 'DELETE'
@@ -127,7 +135,8 @@ function backupPanel(ctx, afterRestore) {
     const payload = ui.backup
     if (!payload) return
     const snapshot = ctx.latest()
-    if (replace && !confirm(t('Thay toàn bộ dữ liệu hiện tại bằng bản sao lưu này?', 'Replace all current records with this backup?'))) return
+    if (replace && !confirm(ctx.cloud ? t('Thay toàn bộ dữ liệu trên tài khoản Cloudflare bằng bản sao lưu này?',
+      'Replace all cloud data with this backup?') : t('Thay toàn bộ dữ liệu hiện tại bằng bản sao lưu này?', 'Replace all current records with this backup?'))) return
     if (replace && snapshot.profiles.length) downloadBackup(snapshot, 'before-replace-backup')
     try {
       const restored = await mutate(data => {

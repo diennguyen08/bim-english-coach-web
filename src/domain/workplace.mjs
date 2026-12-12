@@ -1,3 +1,5 @@
+import { reportSchema } from './contracts.mjs'
+
 export const workplaceSteps = [
   {
     title: ["Đo điểm xuất phát","Baseline listening"], lessonId: 'day-031',
@@ -71,11 +73,73 @@ export const workplaceSteps = [
   },
 ]
 
-export function nextWorkplaceSession(sessions) {
+export function recentResults(sessions) {
+  return sessions.filter(entry => entry.status === 'completed')
+    .sort((a, b) => b.endedAt.localeCompare(a.endedAt) || b.id.localeCompare(a.id))
+    .slice(0, 7)
+}
+
+const exercises = {
+  listen: [
+    'Nghe một yêu cầu ngắn. Nói lại hành động chính trước khi hỏi về hạn hoặc mã bản vẽ.',
+    'Give one short request. Elicit the main action on first listen, then invite a question about the deadline or drawing reference.',
+  ],
+  speak: [
+    'Tự xác nhận việc và thời hạn. Nếu cần, dùng khung “I’ll … by …”, rồi thử lại với dữ kiện mới.',
+    'Elicit an independent confirmation. Offer “I’ll … by …” only if needed, then change the details and remove the cue.',
+  ],
+  check: [
+    'Thử một yêu cầu mới để kiểm tra riêng khả năng nghe hiểu và tự trả lời.',
+    'Use a new spoken request to check first-listen comprehension and independent speaking separately.',
+  ],
+  transfer: [
+    'Thử một tình huống khác cùng độ khó. Tự hỏi lại chi tiết còn thiếu rồi báo tiến độ.',
+    'Change the situation at the same level. Let the learner clarify a missing detail and give an update independently.',
+  ],
+}
+
+const lessonPattern = new RegExp(reportSchema.properties.next_lesson_id.pattern)
+
+function isReviewed(plan) {
+  return typeof plan?.lessonId === 'string' && lessonPattern.test(plan.lessonId) &&
+    typeof plan.focus === 'string' && plan.focus.trim().length > 0 && plan.focus.length <= 500
+}
+
+// Recompute from confirmed reports so restoring or replacing a report changes the next practice too.
+export function dailyPlan(sessions, coachPlan) {
+  const recent = recentResults(sessions)
+  const latest = recent[0]
+  if (!latest) return null
+  const { scores, errors, next_lesson_id, next_focus } = latest.report
+  const recurring = errors.find(error => recent.slice(1).some(entry =>
+    entry.report.errors.some(previous => previous.category === error.category)))?.category
+  const reviewed = isReviewed(coachPlan)
+  let exercise = 'check'
+  let fallback
+  if (scores.L !== null && scores.L < 3) {
+    exercise = 'listen'
+    fallback = 'day-033'
+  } else if (scores.L >= 3 && scores.F !== null && scores.F < 3) {
+    exercise = 'speak'
+    fallback = 'day-031'
+  } else if (scores.L >= 3 && scores.F >= 3) {
+    exercise = 'transfer'
+  }
+  return {
+    lessonId: reviewed ? coachPlan.lessonId : next_lesson_id ?? fallback,
+    focus: reviewed ? coachPlan.focus.trim() : next_focus,
+    reviewed, recurring, exercise: exercises[exercise],
+  }
+}
+
+export function nextWorkplaceSession(sessions, coachPlan) {
   const completed = sessions.filter(session => session.workplaceStep && session.status === 'completed')
   const number = workplaceSteps.findIndex((_, index) => !completed.some(session => session.workplaceStep === index + 1)) + 1
   if (!number) return null
+  if (isReviewed(coachPlan) && sessions.some(session => session.status === 'completed')) {
+    return { number, lessonId: coachPlan.lessonId }
+  }
   const previous = completed.filter(session => session.workplaceStep === number - 1)
-    .sort((a, b) => b.endedAt.localeCompare(a.endedAt))[0]
-  return { number, lessonId: previous?.report?.next_lesson_id ?? workplaceSteps[number - 1].lessonId }
+  const next = dailyPlan(previous)?.lessonId
+  return { number, lessonId: next ?? workplaceSteps[number - 1].lessonId }
 }
